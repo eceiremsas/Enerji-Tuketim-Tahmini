@@ -2,7 +2,7 @@
 
 Fas'ın Tetouan şehrinin üç bölgesi için saatlik elektrik tüketimini MATLAB ile tahmin eden CEN319 dersi final projesi.
 
-**Durum:** Planlama bitti, ham veri depoda. MATLAB kodları henüz yazılmadı.
+**Durum:** Ham veri depoda, `veriYukle.m` yazıldı. Sıradaki kod `onIsle.m`. Güncel işler: [YAPILACAKLAR.md](YAPILACAKLAR.md)
 
 ## Amaç
 
@@ -54,7 +54,8 @@ Ham veri dosyası değiştirilmez. Projede yapay veri kullanılmaz.
 README.md
 Proje_Plani.pdf      proje planı
 data/raw/            UCI'den inen özgün CSV
-*.m                  MATLAB kodları (yazılacak)
+YAPILACAKLAR.md      kim, neyi, ne zaman yapacak
+*.m                  MATLAB kodları (yazılıyor)
 results/             koddan üretilen tablo ve grafikler (oluşacak)
 ```
 
@@ -93,6 +94,7 @@ Her dal tek bir iş paketidir ve güncel `main` dalından açılır. Bir dal, o 
 | `ozellik/hata-analizi` | `hataAnalizi.m` | Dilruba |
 | `ozellik/ana-program` | `main.m`, `kontroller.m` | Ece, ortak |
 | `belge/readme` | `README.md`, `Proje_Plani.pdf` | Ortak |
+| `belge/yapilacaklar` | `YAPILACAKLAR.md` | Ortak |
 | `belge/rapor` | Rapor | Ortak |
 | `belge/sunum` | Sunum | Ortak |
 
