@@ -70,9 +70,31 @@ Kod tamamlandığında bütün adımlar `main.m` ile çalışacak.
 
 ## Çalışma düzeni
 
-- Her iş ayrı bir dalda yapılır, `main` dalına pull request ile alınır.
-- Pull request'i kodu yazmayan bir üye çalıştırıp onaylar.
+- Her değişiklik ilgili dala push'lanır, gerçek veriyle denendikten sonra beklemeden `main` dalına pull request ile alınır.
+- Kodu yazmayan bir üye `main`'deki kodu çalıştırıp inceler. Çıkan sorun aynı dalda düzeltilip yeniden birleştirilir.
 - Yalnızca derste işlenen komut ve yöntemler kullanılır. Her fonksiyonun başına ders notu dayanağı yazılır.
+
+## Dallar
+
+Her dal tek bir iş paketidir ve güncel `main` dalından açılır. Bir dal, o işin ilk değişikliğiyle birlikte açılır; bu yüzden tablodaki dalların bir kısmı henüz görünmeyebilir. Birleşen dallar silinmez.
+
+| Dal | İçindekiler | Sorumlu |
+|---|---|---|
+| `main` | Çalışan son hâl | Ekip |
+| `ozellik/veri-yukle` | `veriYukle.m` | Ece |
+| `ozellik/on-isleme` | `onIsle.m` | Ece |
+| `ozellik/ozellik-cikarma` | `ozellikCikar.m` | Dilruba |
+| `ozellik/veri-bolme` | `veriBol.m` | Zümre |
+| `ozellik/kesif-grafikleri` | `kesifGrafik.m` | Dilruba |
+| `ozellik/olcut-ve-referans` | `performansHesapla.m`, `referansTahmin.m` | Zümre |
+| `ozellik/model-m1` | `modelProfil.m` | Dilruba |
+| `ozellik/model-m2` | `modelDegisim.m` | Ece |
+| `ozellik/model-m3` | `modelSaatlik.m` | Zümre |
+| `ozellik/hata-analizi` | `hataAnalizi.m` | Dilruba |
+| `ozellik/ana-program` | `main.m`, `kontroller.m` | Ece, ortak |
+| `belge/readme` | `README.md`, `Proje_Plani.pdf` | Ortak |
+| `belge/rapor` | Rapor | Ortak |
+| `belge/sunum` | Sunum | Ortak |
 
 ## Kaynaklar
 
