@@ -70,8 +70,8 @@ Kod tamamlandığında bütün adımlar `main.m` ile çalışacak.
 
 ## Çalışma düzeni
 
-- Her değişiklik ilgili dala push'lanır, `main` dalına pull request ile alınır.
-- Pull request'i kodu yazmayan bir üye çalıştırıp onaylar.
+- Her değişiklik ilgili dala push'lanır, gerçek veriyle denendikten sonra beklemeden `main` dalına pull request ile alınır.
+- Kodu yazmayan bir üye `main`'deki kodu çalıştırıp inceler. Çıkan sorun aynı dalda düzeltilip yeniden birleştirilir.
 - Yalnızca derste işlenen komut ve yöntemler kullanılır. Her fonksiyonun başına ders notu dayanağı yazılır.
 
 ## Dallar
@@ -80,7 +80,7 @@ Her dal tek bir iş paketidir ve güncel `main` dalından açılır. Bir dal, o 
 
 | Dal | İçindekiler | Sorumlu |
 |---|---|---|
-| `main` | Onaylanmış, çalışan son hâl | Ekip |
+| `main` | Çalışan son hâl | Ekip |
 | `ozellik/veri-yukle` | `veriYukle.m` | Ece |
 | `ozellik/on-isleme` | `onIsle.m` | Ece |
 | `ozellik/ozellik-cikarma` | `ozellikCikar.m` | Dilruba |
