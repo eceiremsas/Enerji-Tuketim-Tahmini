@@ -1,0 +1,12 @@
+# Ders materyali GitHub'a yüklenmez
+ders_slaytlari/
+Proje Yönetimi*.pdf
+
+# Ortak tek kopyadan izlenir, depoda tutulmaz
+Yapilacaklar.xlsx
+
+# Geçici dosyalar
+~$*
+*.asv
+*.autosave
+slprj/
