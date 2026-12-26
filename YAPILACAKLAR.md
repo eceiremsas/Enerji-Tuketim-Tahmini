@@ -1,6 +1,6 @@
 # Yapılacaklar
 
-Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak sunum.
+Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:30 sunum (Ofis F-309).
 
 ## Nasıl kullanılır?
 
@@ -14,7 +14,7 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak sunum.
 | Kişi | Biten | Şu an başlayabileceği işler |
 |---|---|---|
 | Ece | 4 / 25 | **EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
-| Dilruba | 1 / 25 | **D2** Sunum saatini tablodan seç<br>**D3** Daveti kabul et, depoyu bilgisayarına al, ver ile sürümüne bak<br>**DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)<br>**DB2** Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7) |
+| Dilruba | 2 / 25 | **D3** Daveti kabul et, depoyu bilgisayarına al, ver ile sürümüne bak<br>**DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)<br>**DB2** Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7) |
 | Zümre | 1 / 25 | **Z2** Daveti kabul et, depoyu bilgisayarına al, ver ile sürümüne bak<br>**Z4** veriYukle.m'yi kendi bilgisayarında çalıştır ve incele<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
 
 ## Ece
@@ -139,7 +139,7 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak sunum.
   - **Önce:** Zümre Z20, Ece E19
   - **Bitti sayılması için:** Teslim edildiği ekranda görüldü
   - **Bunu bekleyen:** Ece E21, Dilruba D21, Zümre Z21
-- [ ] **E21** · 8 Ocak · Sunum: 8 Ocak, Ofis F-309
+- [ ] **E21** · 8 Ocak · Sunum: 8 Ocak, 17:00-17:30, Ofis F-309
   - **Durum:** ⛔ BEKLE, önce: Ece E20 (teslim)
   - **Yapıldı:** -
   - **Önce:** Ece E20
@@ -175,9 +175,9 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak sunum.
   - **Yapıldı:** 26 Aralık 2026 18:36, Dilruba (Ece bildirdi)
   - **Bitti sayılması için:** Gruba "onay" yazıldı
   - **Bunu bekleyen:** Ece E4, Zümre Z3
-- [ ] **D2** · 26 Aralık · Sunum saatini tablodan seç
-  - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+- [x] **D2** · 26 Aralık · Sunum saatini tablodan seç
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 26 Aralık 2026 19:49, ekip (Ece bildirdi): 17:00-17:30
   - **Bitti sayılması için:** Saat grupta paylaşıldı
 - [ ] **D3** · 26 Aralık · Daveti kabul et, depoyu bilgisayarına al, ver ile sürümüne bak
   - **Durum:** ▶ BAŞLA
@@ -286,7 +286,7 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak sunum.
   - **Önce:** Ece E17, Dilruba D19, Zümre Z18
   - **Bitti sayılması için:** 30 dakikanın altında
   - **Bunu bekleyen:** Zümre Z20
-- [ ] **D21** · 8 Ocak · Sunum: 8 Ocak, Ofis F-309
+- [ ] **D21** · 8 Ocak · Sunum: 8 Ocak, 17:00-17:30, Ofis F-309
   - **Durum:** ⛔ BEKLE, önce: Ece E20 (teslim)
   - **Yapıldı:** -
   - **Önce:** Ece E20
@@ -436,7 +436,7 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak sunum.
   - **Önce:** Ece E18, Dilruba D20, Zümre Z19, Ece E16, Dilruba D18, Dilruba D15, Zümre Z15
   - **Bitti sayılması için:** Teslim paketi hazır (Plan Bölüm 1.3)
   - **Bunu bekleyen:** Ece E19, Ece E20, Ece EB3, Dilruba DB3, Zümre ZB3, Ece EB4, Dilruba DB4, Zümre ZB4
-- [ ] **Z21** · 8 Ocak · Sunum: 8 Ocak, Ofis F-309; kapanış notunu yaz
+- [ ] **Z21** · 8 Ocak · Sunum: 8 Ocak, 17:00-17:30, Ofis F-309; kapanış notunu yaz
   - **Durum:** ⛔ BEKLE, önce: Ece E20 (teslim)
   - **Yapıldı:** -
   - **Önce:** Ece E20
