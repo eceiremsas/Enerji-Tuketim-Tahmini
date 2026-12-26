@@ -1,0 +1,3 @@
+# Ham veri olduğu gibi saklanır, satır sonları değiştirilmez
+*.csv -text
+*.pdf binary
