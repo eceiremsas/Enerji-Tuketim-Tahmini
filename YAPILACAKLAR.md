@@ -13,9 +13,9 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
 
 | Kişi | Biten | Şu an başlayabileceği işler |
 |---|---|---|
-| Ece | 5 / 25 | **EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
-| Dilruba | 2 / 25 | **D3** Daveti kabul et, depoyu bilgisayarına al, ver ile sürümüne bak<br>**DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)<br>**DB2** Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7) |
-| Zümre | 1 / 25 | **Z2** Daveti kabul et, depoyu bilgisayarına al, ver ile sürümüne bak<br>**Z4** veriYukle.m'yi kendi bilgisayarında çalıştır ve incele<br>**Z5** onIsle.m'yi kendi bilgisayarında çalıştır ve incele<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23) |
+| Ece | 6 / 25 | **EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
+| Dilruba | 2 / 25 | **D3** Daveti kabul et, depoyu bilgisayarına al, ver ile sürümüne bak<br>**D5** ozellikCikar.m: saat, hafta sonu, artışlar, sıcaklık farkı<br>**DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)<br>**DB2** Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7) |
+| Zümre | 3 / 25 | **Z2** Daveti kabul et, depoyu bilgisayarına al, ver ile sürümüne bak<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
 
 ## Ece
 
@@ -44,7 +44,7 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
   - **Bitti sayılması için:** 52.416 satır, 9 sütun
   - **Bunu bekleyen:** Zümre Z4, Ece E5
 - [x] **E5** · 28 Aralık · onIsle.m: beş denetim ve saatlik tablo
-  - **Durum:** ⚠ Tiki kontrol et, önceki iş açık: Z4
+  - **Durum:** ✅ BİTTİ
   - **Yapıldı:** 26 Aralık 2026 20:00, Ece (Claude yardımıyla)
   - **Önce:** Ece E4, Zümre Z4
   - **Bitti sayılması için:** 8.736 satır; öncesi/sonrası sayıları kayıtlı
@@ -55,9 +55,9 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
   - **Önce:** Zümre Z3, Zümre Z6
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Ece E9, Zümre Z9
-- [ ] **E7** · 29 Aralık · kontroller.m: 1. ve 2. denetim
-  - **Durum:** ⛔ BEKLE, önce: Zümre Z5 (onIsle.m incelemesi)
-  - **Yapıldı:** -
+- [x] **E7** · 29 Aralık · kontroller.m: 1. ve 2. denetim
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 26 Aralık 2026 20:04, Ece (Claude yardımıyla)
   - **Önce:** Ece E5, Zümre Z5
   - **Bitti sayılması için:** İki denetim hatasız geçiyor
   - **Bunu bekleyen:** Dilruba D7, Zümre Z8
@@ -191,7 +191,7 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
   - **Önce:** Dilruba D3
   - **Bitti sayılması için:** Depoda okunuyor
 - [ ] **D5** · 29 Aralık · ozellikCikar.m: saat, hafta sonu, artışlar, sıcaklık farkı
-  - **Durum:** ⛔ BEKLE, önce: Zümre Z5 (onIsle.m incelemesi)
+  - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Önce:** Ece E5, Zümre Z5
   - **Bitti sayılması için:** 8.567 satır
@@ -203,7 +203,7 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Ece E9, Dilruba D8, Zümre Z9, Dilruba D10
 - [ ] **D7** · 30 Aralık · kontroller.m: 3. denetim (kayıtlar beklenen zamanda mı)
-  - **Durum:** ⛔ BEKLE, önce: Ece E7 (kontroller.m); Dilruba D5 (ozellikCikar.m)
+  - **Durum:** ⛔ BEKLE, önce: Dilruba D5 (ozellikCikar.m)
   - **Yapıldı:** -
   - **Önce:** Ece E7, Dilruba D5
   - **Bitti sayılması için:** Denetim hatasız geçiyor
@@ -334,15 +334,15 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
   - **Önce:** Zümre Z2, Ece E2, Dilruba D1, Zümre Z1
   - **Bitti sayılması için:** Elle hesaplanan küçük örnekle aynı sonuç
   - **Bunu bekleyen:** Zümre Z6, Ece E6
-- [ ] **Z4** · 27 Aralık - 28 Aralık · veriYukle.m'yi kendi bilgisayarında çalıştır ve incele
-  - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+- [x] **Z4** · 27 Aralık - 28 Aralık · veriYukle.m'yi kendi bilgisayarında çalıştır ve incele
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 26 Aralık 2026 20:03, Zümre (Ece bildirdi)
   - **Önce:** Ece E4
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Ece E5
-- [ ] **Z5** · 28 Aralık · onIsle.m'yi kendi bilgisayarında çalıştır ve incele
-  - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+- [x] **Z5** · 28 Aralık · onIsle.m'yi kendi bilgisayarında çalıştır ve incele
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 26 Aralık 2026 20:03, Zümre (Ece bildirdi)
   - **Önce:** Ece E5
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Dilruba D5, Ece E7
@@ -359,7 +359,7 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
   - **Bitti sayılması için:** 5.996 / 1.285 / 1.286 satır
   - **Bunu bekleyen:** Dilruba D6, Zümre Z8, Ece E9, Dilruba D8, Zümre Z9, Dilruba D10
 - [ ] **Z8** · 30 Aralık · kontroller.m: 4. denetim (bölmelerin tarih sırası)
-  - **Durum:** ⛔ BEKLE, önce: Ece E7 (kontroller.m); Zümre Z7 (veriBol.m)
+  - **Durum:** ⛔ BEKLE, önce: Zümre Z7 (veriBol.m)
   - **Yapıldı:** -
   - **Önce:** Ece E7, Zümre Z7
   - **Bitti sayılması için:** Denetim hatasız geçiyor
