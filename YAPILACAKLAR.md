@@ -13,9 +13,9 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
 
 | Kişi | Biten | Şu an başlayabileceği işler |
 |---|---|---|
-| Ece | 6 / 25 | **EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
-| Dilruba | 2 / 25 | **D3** Daveti kabul et, depoyu bilgisayarına al, ver ile sürümüne bak<br>**D5** ozellikCikar.m: saat, hafta sonu, artışlar, sıcaklık farkı<br>**DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)<br>**DB2** Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7) |
-| Zümre | 3 / 25 | **Z2** Daveti kabul et, depoyu bilgisayarına al, ver ile sürümüne bak<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
+| Ece | 7 / 25 | **EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
+| Dilruba | 4 / 25 | **D4** README.md'yi oku ve kontrol et<br>**D7** kontroller.m: 3. denetim (kayıtlar beklenen zamanda mı)<br>**DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)<br>**DB2** Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7) |
+| Zümre | 4 / 25 | **Z3** performansHesapla.m: MAE, RMSE, MAPE, R²<br>**Z7** veriBol.m: zaman sırasıyla böl<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
 
 ## Ece
 
@@ -61,9 +61,9 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
   - **Önce:** Ece E5, Zümre Z5
   - **Bitti sayılması için:** İki denetim hatasız geçiyor
   - **Bunu bekleyen:** Dilruba D7, Zümre Z8
-- [ ] **E8** · 29 Aralık - 30 Aralık · ozellikCikar.m'yi incele
-  - **Durum:** ⛔ BEKLE, önce: Dilruba D5 (ozellikCikar.m)
-  - **Yapıldı:** -
+- [x] **E8** · 29 Aralık - 30 Aralık · ozellikCikar.m'yi incele
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 31 Aralık 2026 12:05, Ece (Claude yardımıyla)
   - **Önce:** Dilruba D5
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Zümre Z7
@@ -179,20 +179,20 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
   - **Durum:** ✅ BİTTİ
   - **Yapıldı:** 26 Aralık 2026 19:49, ekip (Ece bildirdi): 17:00-17:30
   - **Bitti sayılması için:** Saat grupta paylaşıldı
-- [ ] **D3** · 26 Aralık · Daveti kabul et, depoyu bilgisayarına al, ver ile sürümüne bak
-  - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+- [x] **D3** · 26 Aralık · Daveti kabul et, depoyu bilgisayarına al, ver ile sürümüne bak
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 31 Aralık 2026 11:57, Dilruba (Claude yardımıyla)
   - **Önce:** Ece E3
   - **Bitti sayılması için:** Depo açılıyor; MATLAB R2020a veya yenisi
   - **Bunu bekleyen:** Dilruba D4
 - [ ] **D4** · 27 Aralık · README.md'yi oku ve kontrol et
-  - **Durum:** ⛔ BEKLE, önce: Dilruba D3 (depo kurulumu)
+  - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Önce:** Dilruba D3
   - **Bitti sayılması için:** Depoda okunuyor
-- [ ] **D5** · 29 Aralık · ozellikCikar.m: saat, hafta sonu, artışlar, sıcaklık farkı
-  - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+- [x] **D5** · 29 Aralık · ozellikCikar.m: saat, hafta sonu, artışlar, sıcaklık farkı
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 31 Aralık 2026 11:57, Dilruba (Claude yardımıyla)
   - **Önce:** Ece E5, Zümre Z5
   - **Bitti sayılması için:** 8.567 satır
   - **Bunu bekleyen:** Ece E8, Zümre Z7, Dilruba D7
@@ -203,7 +203,7 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Ece E9, Dilruba D8, Zümre Z9, Dilruba D10
 - [ ] **D7** · 30 Aralık · kontroller.m: 3. denetim (kayıtlar beklenen zamanda mı)
-  - **Durum:** ⛔ BEKLE, önce: Dilruba D5 (ozellikCikar.m)
+  - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Önce:** Ece E7, Dilruba D5
   - **Bitti sayılması için:** Denetim hatasız geçiyor
@@ -322,14 +322,14 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
   - **Yapıldı:** 26 Aralık 2026 18:36, Zümre (Ece bildirdi)
   - **Bitti sayılması için:** Gruba "onay" yazıldı
   - **Bunu bekleyen:** Ece E4, Zümre Z3
-- [ ] **Z2** · 26 Aralık · Daveti kabul et, depoyu bilgisayarına al, ver ile sürümüne bak
-  - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+- [x] **Z2** · 26 Aralık · Daveti kabul et, depoyu bilgisayarına al, ver ile sürümüne bak
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 31 Aralık 2026 11:58, Zümre (Ece bildirdi)
   - **Önce:** Ece E3
   - **Bitti sayılması için:** Depo açılıyor; MATLAB R2020a veya yenisi
   - **Bunu bekleyen:** Zümre Z3
 - [ ] **Z3** · 27 Aralık · performansHesapla.m: MAE, RMSE, MAPE, R²
-  - **Durum:** ⛔ BEKLE, önce: Zümre Z2 (depo kurulumu)
+  - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Önce:** Zümre Z2, Ece E2, Dilruba D1, Zümre Z1
   - **Bitti sayılması için:** Elle hesaplanan küçük örnekle aynı sonuç
@@ -353,7 +353,7 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
   - **Bitti sayılması için:** İki tahmin sütunu üretiyor
   - **Bunu bekleyen:** Ece E6, Zümre Z9
 - [ ] **Z7** · 30 Aralık · veriBol.m: zaman sırasıyla böl
-  - **Durum:** ⛔ BEKLE, önce: Dilruba D5 (ozellikCikar.m); Ece E8 (ozellikCikar.m incelemesi)
+  - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Önce:** Dilruba D5, Ece E8
   - **Bitti sayılması için:** 5.996 / 1.285 / 1.286 satır
