@@ -14,7 +14,7 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
 | Kişi | Biten | Şu an başlayabileceği işler |
 |---|---|---|
 | Ece | 7 / 25 | **EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
-| Dilruba | 4 / 25 | **D4** README.md'yi oku ve kontrol et<br>**D7** kontroller.m: 3. denetim (kayıtlar beklenen zamanda mı)<br>**DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)<br>**DB2** Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7) |
+| Dilruba | 6 / 25 | **DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)<br>**DB2** Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7) |
 | Zümre | 4 / 25 | **Z3** performansHesapla.m: MAE, RMSE, MAPE, R²<br>**Z7** veriBol.m: zaman sırasıyla böl<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
 
 ## Ece
@@ -185,9 +185,9 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
   - **Önce:** Ece E3
   - **Bitti sayılması için:** Depo açılıyor; MATLAB R2020a veya yenisi
   - **Bunu bekleyen:** Dilruba D4
-- [ ] **D4** · 27 Aralık · README.md'yi oku ve kontrol et
-  - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+- [x] **D4** · 27 Aralık · README.md'yi oku ve kontrol et
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 31 Aralık 2026 12:10, Dilruba (Claude yardımıyla)
   - **Önce:** Dilruba D3
   - **Bitti sayılması için:** Depoda okunuyor
 - [x] **D5** · 29 Aralık · ozellikCikar.m: saat, hafta sonu, artışlar, sıcaklık farkı
@@ -202,9 +202,9 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
   - **Önce:** Zümre Z7
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Ece E9, Dilruba D8, Zümre Z9, Dilruba D10
-- [ ] **D7** · 30 Aralık · kontroller.m: 3. denetim (kayıtlar beklenen zamanda mı)
-  - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+- [x] **D7** · 30 Aralık · kontroller.m: 3. denetim (kayıtlar beklenen zamanda mı)
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 31 Aralık 2026 12:10, Dilruba (Claude yardımıyla)
   - **Önce:** Ece E7, Dilruba D5
   - **Bitti sayılması için:** Denetim hatasız geçiyor
   - **Bunu bekleyen:** Ece E12
