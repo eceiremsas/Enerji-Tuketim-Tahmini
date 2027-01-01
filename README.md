@@ -2,7 +2,7 @@
 
 Fas'ın Tetouan şehrinin üç bölgesi için saatlik elektrik tüketimini MATLAB ile tahmin eden CEN319 dersi final projesi.
 
-**Durum:** Veri okuma, ön işleme, özellikler, veri bölme, hata ölçütleri, referans tahminler, dört denetim, üç model, keşif grafikleri ve hata analizi kodu hazır. Modeller doğrulama verisinde karşılaştırıldı ve M2 seçildi. Sırada `main.m` ve test var. Güncel işler: [YAPILACAKLAR.md](YAPILACAKLAR.md)
+**Durum:** Veri okuma, ön işleme, özellikler, veri bölme, hata ölçütleri, referans tahminler, dört denetim, üç model, keşif grafikleri, hata analizi kodu ve `main.m` hazır. Modeller doğrulama verisinde karşılaştırıldı ve M2 seçildi. Sırada test ve sonuçların yorumu var. Güncel işler: [YAPILACAKLAR.md](YAPILACAKLAR.md)
 
 ## Amaç
 
@@ -74,7 +74,7 @@ README.md
 Proje_Plani.pdf      proje planı
 data/raw/            UCI'den inen özgün CSV
 YAPILACAKLAR.md      kim, neyi, ne zaman yapacak
-*.m                  MATLAB kodları (yazılıyor)
+*.m                  MATLAB kodları
 results/             koddan üretilen tablo ve grafikler
 rapor/               rapor bölümleri (Word)
 ```
@@ -87,7 +87,11 @@ MATLAB R2020a veya daha yeni bir sürüm gerekir.
 git clone https://github.com/eceiremsas/Enerji-Tuketim-Tahmini.git
 ```
 
-Kod tamamlandığında bütün adımlar `main.m` ile çalışacak.
+## Çalıştırma
+
+MATLAB'da proje klasöründeyken `main` yazın. Veri okuma, denetimler, keşif grafikleri, özellik katkısı ve model seçimi sırayla çalışır; tablo ve grafikler `results/` klasörüne yazılır. Yaklaşık bir buçuk dakika sürer.
+
+Test bölümü kapalı gelir (`main.m` içinde `testCalistir = 0`). Test bir kez, model seçildikten sonra ölçülür.
 
 Arayüzü açmak için MATLAB'da proje klasöründeyken `enerjiGUI` yazın. Bölge, yöntem, dönem ve hafta seçilir; gerçek tüketim, tahmin ve hata çizilir.
 
