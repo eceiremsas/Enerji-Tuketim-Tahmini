@@ -13,9 +13,9 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
 
 | Kişi | Biten | Şu an başlayabileceği işler |
 |---|---|---|
-| Ece | 11 / 25 | **E10** modelSaatlik.m ve kesifGrafik.m'yi incele<br>**E12** main.m: bütün adımları sırayla çalıştır<br>**EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
-| Dilruba | 13 / 25 | **DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)<br>**DB2** Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7) |
-| Zümre | 14 / 27 | **ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
+| Ece | 12 / 25 | **E10** modelSaatlik.m ve kesifGrafik.m'yi incele<br>**EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
+| Dilruba | 13 / 25 | **D15** main.m'yi kendi bilgisayarında çalıştır<br>**DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)<br>**DB2** Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7) |
+| Zümre | 14 / 27 | **Z15** main.m'yi kendi bilgisayarında çalıştır<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
 
 ## Hazır kodlar nereden alınacak?
 
@@ -138,9 +138,9 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Önce:** Zümre Z9, Zümre Z10, Dilruba D8, Ece E9
   - **Bitti sayılması için:** Seçilen model ve gerekçesi yazılı
   - **Bunu bekleyen:** Ece E12
-- [ ] **E12** · 2 Ocak · main.m: bütün adımları sırayla çalıştır
-  - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+- [x] **E12** · 2 Ocak · main.m: bütün adımları sırayla çalıştır
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 1 Ocak 2027 19:28, Ece (Claude yardımıyla)
   - **Önce:** Ece E11, Dilruba D7, Zümre Z8
   - **Bitti sayılması için:** Tek komutla hatasız çalışıyor
   - **Nasıl yapılacak:**
@@ -330,7 +330,7 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Bitti sayılması için:** Bulgu ve olası neden ayrı yazıldı
   - **Bunu bekleyen:** Dilruba D17
 - [ ] **D15** · 3 Ocak · main.m'yi kendi bilgisayarında çalıştır
-  - **Durum:** ⛔ BEKLE, önce: Ece E12 (main.m)
+  - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Önce:** Ece E12
   - **Bitti sayılması için:** Aynı sonuçlar çıktı
@@ -476,10 +476,16 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Zümre Z12, Dilruba D13
 - [ ] **Z12** · 3 Ocak · Seçilen modeli test verisinde BİR KEZ çalıştır
-  - **Durum:** ⛔ BEKLE, önce: Ece E12 (main.m); Ece E10 (modelSaatlik.m ve kesifGrafik.m incelemesi)
+  - **Durum:** ⛔ BEKLE, önce: Ece E10 (modelSaatlik.m ve kesifGrafik.m incelemesi)
   - **Yapıldı:** -
   - **Önce:** Ece E12, Dilruba D11, Ece E6, Dilruba D6, Dilruba D9, Ece E10, Zümre Z11, Zümre Z13
   - **Bitti sayılması için:** Test tablosu results/ içinde
+  - **Nasıl yapılacak:**
+    1. `git pull` yap, `main.m` içinde `testCalistir = 0` satırını `testCalistir = 1` yap
+    2. MATLAB'da `main` yaz. Yaklaşık bir buçuk dakika sürer
+    3. `results/` içinde `test_sonuclari.csv`, `test_rmse.png`, `hata_bolge1-3.png` ve `en_kotu10_bolge1-3.csv` oluşur
+    4. Bu dosyaları ve `main.m`'yi `ozellik/ana-program` dalına ekle, pull request aç
+    5. Sonuca bakıp model veya ağırlık değiştirme
   - **Bunu bekleyen:** Dilruba D13, Zümre Z23
 - [ ] **Z14** · 3 Ocak · 3. bölgenin yorumu: nerede ve neden hata var?
   - **Durum:** ⛔ BEKLE, önce: Dilruba D13 (hata grafikleri)
@@ -488,7 +494,7 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Bitti sayılması için:** Bulgu ve olası neden ayrı yazıldı
   - **Bunu bekleyen:** Dilruba D17
 - [ ] **Z15** · 3 Ocak · main.m'yi kendi bilgisayarında çalıştır
-  - **Durum:** ⛔ BEKLE, önce: Ece E12 (main.m)
+  - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Önce:** Ece E12
   - **Bitti sayılması için:** Aynı sonuçlar çıktı
