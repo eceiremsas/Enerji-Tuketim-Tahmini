@@ -47,6 +47,8 @@ function hataAnalizi(F, egitim, satirlar, tahmin, bolge)
 %   gca ile eksen ayarı      Graphss s.14
 %   subplot                  Graphss s.16
 %   histogram, bar           MATLAB Graphics Ders Notları s.3, s.6
+%   Tek istisna theme: slaytlarda yoktur. MATLAB koyu temadaysa kaydedilen
+%   grafik okunmaz; enerjiGUI.m'deki gibi yalnızca açık tema için kullanılır.
 
 if exist('results', 'dir') ~= 7
     mkdir('results');
@@ -148,5 +150,15 @@ xlabel('Saat (hatası büyükten küçüğe)');
 ylabel('Toplam hatadaki pay (%)');
 title(sprintf('Pareto: hatanın %%80''i %d saatten geliyor', saatSayisi));
 
+acikTema(gcf);
 exportgraphics(gcf, fullfile('results', sprintf('hata_bolge%d.png', bolge)));
+end
+
+function acikTema(f)
+% MATLAB koyu temadaysa grafiği açık temaya çevirir.
+try
+    theme(f, 'light');
+catch
+    % R2025a'dan eski sürümlerde theme komutu yok, sorun değil.
+end
 end
