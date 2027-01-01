@@ -5,7 +5,7 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
 ## Nasıl kullanılır?
 
 1. Kendi bölümünde işin **Durum** satırına bak. BEKLE yazıyorsa başlama; kimi beklediğin yazar.
-2. Bitirdiğin işi tikle: bu dosyayı GitHub'da aç, kalem simgesine bas, işin başındaki `[ ]` işaretini `[x]` yap. Altındaki **Yapıldı** satırına tarihi, saati ve adını yaz, sonra **Commit changes** de. Örnek: `27 Aralık 2026 14:30, Zümre`
+2. Bitirdiğin işi tikle: bu dosyayı GitHub'da aç, kalem simgesine bas, işin başındaki `[ ]` işaretini `[x]` yap. Altındaki **Yapıldı** satırına tarihi, saati ve adını yaz, sonra **Commit changes** de. Örnek: `1 Ocak 2027 14:30, Zümre`
 3. İşi bitirdiğin anda tikle, sona bırakma. Yalnızca kendi bölümünü tikle. Yapılmayan iş açık kalır.
 4. Durum satırı tik atınca kendiliğinden değişmez, sonraki güncellemede yenilenir. Emin olmak için **Önce** satırındaki işlerin tikli olup olmadığına bak.
 
@@ -13,9 +13,51 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
 
 | Kişi | Biten | Şu an başlayabileceği işler |
 |---|---|---|
-| Ece | 7 / 25 | **EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
+| Ece | 7 / 25 | **E14** Rapor: veri seti, ön işleme<br>**EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
 | Dilruba | 6 / 25 | **DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)<br>**DB2** Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7) |
 | Zümre | 4 / 25 | **Z3** performansHesapla.m: MAE, RMSE, MAPE, R²<br>**Z7** veriBol.m: zaman sırasıyla böl<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
+
+## Güncel takvim: 1-5 Ocak
+
+Modeller planlanandan geç kaldığı için kalan işler 1 Ocak'ta yeniden sıralandı. Kişilerin iş paketleri değişmedi. Plandaki takvimin yerine bu tablo geçerlidir.
+
+| Gün | Ece | Dilruba | Zümre | Gün sonunda |
+|---|---|---|---|---|
+| 1 Ocak | E9 (M2), E14 | D8 (M1), D10 | **Z3, Z7 (önce bunlar)**, Z6, Z8 | M1 ve M2 çalışıyor |
+| 2 Ocak | E6, E10, E11, E12, E14 | D6, D9, D10, D11, D12 | Z9, Z10 (M3), Z11, Z13 | Model seçildi, `main.m` çalışıyor |
+| 3 Ocak | E13 | D13, D14, D15, D16 | Z12 (test, bir kez), Z14, Z15, Z16 | Test sonucu, grafikler ve yorumlar hazır |
+| 4 Ocak | E15, E16 | D17, D18 | Z17 | Rapor bitti |
+| 5 Ocak | E17, E18 | D19, D20 | Z18, Z19, Z20 | Sunum ve iki prova bitti |
+
+Kod incelemeleri kod yazmayı bekletmez, ama hepsi test çalıştırılmadan (Z12) önce biter.
+
+## Fonksiyonların ortak düzeni
+
+Herkes aynı düzeni kullanırsa dosyalar `main.m` içinde doğrudan birleşir. `F`, `ozellikCikar.m` çıktısıdır (8.567 satır). `egitim`, `dogrulama` ve `test` aynı uzunlukta mantıksal sütunlardır. Modeller yalnızca `egitim` satırlarından öğrenir, 8.567 satırın hepsi için tahmin verir.
+
+| Dosya | Yazan | Tanım |
+|---|---|---|
+| `veriBol.m` | Zümre | `[egitim, dogrulama, test] = veriBol(F)` |
+| `performansHesapla.m` | Zümre | `[MAE, RMSE, MAPE, R2] = performansHesapla(gercek, tahmin)` |
+| `referansTahmin.m` | Zümre | `[R1, R2] = referansTahmin(S, F, bolge)` |
+| `modelProfil.m` | Dilruba | `tahmin = modelProfil(F, egitim, bolge)` |
+| `modelDegisim.m` | Ece | `[tahmin, w1, w2] = modelDegisim(F, egitim, bolge)` |
+| `modelSaatlik.m` | Zümre | `[tahmin, w1, w2] = modelSaatlik(F, egitim, bolge)` |
+| `kesifGrafik.m` | Dilruba | `kesifGrafik(F, egitim)` |
+| `hataAnalizi.m` | Dilruba | `hataAnalizi(F, egitim, satirlar, tahmin, bolge)` |
+| `kontroller.m` | Ortak | `kontroller(dosya, T, S, F, egitim, dogrulama, test)` |
+
+`F` içinde `bolge` numaralı bölgenin sütunları: tüketim `7+bolge`, önceki saat `13+bolge`, dünkü artış `16+bolge`, geçen haftaki artış `19+bolge`.
+
+### Beklenen doğrulama RMSE değerleri (kW)
+
+Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buraya yazılmaz; onlar 3 Ocak'ta Z12 ile çıkar.
+
+| Bölge | R1 | R2 | M1 | M2 | M3 |
+|---|---|---|---|---|---|
+| 1 | 2.723 | 1.631 | 2.962 | 682 | 677 |
+| 2 | 1.788 | 1.921 | 2.511 | 492 | 491 |
+| 3 | 1.394 | 818 | 7.028 | 390 | 403 |
 
 ## Ece
 
@@ -48,13 +90,7 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
   - **Yapıldı:** 26 Aralık 2026 20:00, Ece (Claude yardımıyla)
   - **Önce:** Ece E4, Zümre Z4
   - **Bitti sayılması için:** 8.736 satır; öncesi/sonrası sayıları kayıtlı
-  - **Bunu bekleyen:** Zümre Z5, Dilruba D5, Ece E7
-- [ ] **E6** · 28 Aralık - 29 Aralık · performansHesapla.m ve referansTahmin.m'yi incele
-  - **Durum:** ⛔ BEKLE, önce: Zümre Z3 (performansHesapla.m); Zümre Z6 (referansTahmin.m)
-  - **Yapıldı:** -
-  - **Önce:** Zümre Z3, Zümre Z6
-  - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
-  - **Bunu bekleyen:** Ece E9, Zümre Z9
+  - **Bunu bekleyen:** Zümre Z5, Dilruba D5, Ece E7, Ece E14
 - [x] **E7** · 29 Aralık · kontroller.m: 1. ve 2. denetim
   - **Durum:** ✅ BİTTİ
   - **Yapıldı:** 26 Aralık 2026 20:04, Ece (Claude yardımıyla)
@@ -67,46 +103,52 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
   - **Önce:** Dilruba D5
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Zümre Z7
-- [ ] **E9** · 31 Aralık · modelDegisim.m (M2): iki ağırlığı döngüyle ara
-  - **Durum:** ⛔ BEKLE, önce: Zümre Z7 (veriBol.m); Dilruba D6 (veriBol.m incelemesi); Ece E6 (performansHesapla.m ve referansTahmin.m incelemesi)
+- [ ] **E9** · 1 Ocak · modelDegisim.m (M2): iki ağırlığı döngüyle ara
+  - **Durum:** ⛔ BEKLE, önce: Zümre Z3 (performansHesapla.m); Zümre Z7 (veriBol.m)
   - **Yapıldı:** -
-  - **Önce:** Zümre Z7, Dilruba D6, Ece E6
-  - **Bitti sayılması için:** Üç bölgenin doğrulama RMSE'si
-  - **Bunu bekleyen:** Dilruba D9, Zümre Z10, Dilruba D11, Ece E14
-- [ ] **E10** · 1 Ocak · modelSaatlik.m ve kesifGrafik.m'yi incele
+  - **Önce:** Zümre Z3, Zümre Z7
+  - **Bitti sayılması için:** Üç bölgenin doğrulama RMSE'si yukarıdaki RMSE tablosuyla aynı
+  - **Bunu bekleyen:** Zümre Z10, Dilruba D9, Ece E11, Dilruba D11, Ece E15
+- [ ] **E6** · 1 Ocak - 2 Ocak · performansHesapla.m ve referansTahmin.m'yi incele
+  - **Durum:** ⛔ BEKLE, önce: Zümre Z3 (performansHesapla.m); Zümre Z6 (referansTahmin.m)
+  - **Yapıldı:** -
+  - **Önce:** Zümre Z3, Zümre Z6
+  - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
+  - **Bunu bekleyen:** Zümre Z12
+- [ ] **E10** · 2 Ocak · modelSaatlik.m ve kesifGrafik.m'yi incele
   - **Durum:** ⛔ BEKLE, önce: Zümre Z10 (modelSaatlik.m); Dilruba D10 (kesifGrafik.m)
   - **Yapıldı:** -
   - **Önce:** Zümre Z10, Dilruba D10
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
-  - **Bunu bekleyen:** Ece E11
-- [ ] **E11** · 1 Ocak · Karşılaştırma tablosu ve model seçimi (yalnız doğrulama)
-  - **Durum:** ⛔ BEKLE, önce: Zümre Z9 (R1 ve R2 sonuçları); Zümre Z10 (modelSaatlik.m); Zümre Z11 (modelProfil.m incelemesi); Ece E10 (modelSaatlik.m ve kesifGrafik.m incelemesi)
+  - **Bunu bekleyen:** Zümre Z12
+- [ ] **E11** · 2 Ocak · Karşılaştırma tablosu ve model seçimi (yalnız doğrulama)
+  - **Durum:** ⛔ BEKLE, önce: Zümre Z9 (R1 ve R2 sonuçları); Zümre Z10 (modelSaatlik.m); Dilruba D8 (modelProfil.m); Ece E9 (modelDegisim.m)
   - **Yapıldı:** -
-  - **Önce:** Zümre Z9, Zümre Z10, Zümre Z11, Ece E10
+  - **Önce:** Zümre Z9, Zümre Z10, Dilruba D8, Ece E9
   - **Bitti sayılması için:** Seçilen model ve gerekçesi yazılı
-  - **Bunu bekleyen:** Ece E12, Dilruba D12
+  - **Bunu bekleyen:** Ece E12
 - [ ] **E12** · 2 Ocak · main.m: bütün adımları sırayla çalıştır
-  - **Durum:** ⛔ BEKLE, önce: Ece E11 (model seçimi); Dilruba D7 (kontroller.m); Zümre Z8 (kontroller.m)
+  - **Durum:** ⛔ BEKLE, önce: Ece E11 (model seçimi); Zümre Z8 (kontroller.m)
   - **Yapıldı:** -
   - **Önce:** Ece E11, Dilruba D7, Zümre Z8
   - **Bitti sayılması için:** Tek komutla hatasız çalışıyor
   - **Bunu bekleyen:** Zümre Z12, Dilruba D15, Zümre Z15
+- [ ] **E14** · 1 Ocak - 2 Ocak · Rapor: veri seti, ön işleme
+  - **Durum:** ▶ BAŞLA
+  - **Yapıldı:** -
+  - **Önce:** Ece E5
+  - **Bitti sayılması için:** Bölümler ortak dosyada
+  - **Bunu bekleyen:** Ece E15
 - [ ] **E13** · 3 Ocak · 1. bölgenin yorumu: nerede ve neden hata var?
   - **Durum:** ⛔ BEKLE, önce: Dilruba D13 (hata grafikleri)
   - **Yapıldı:** -
   - **Önce:** Dilruba D13
   - **Bitti sayılması için:** Bulgu ve olası neden ayrı yazıldı
   - **Bunu bekleyen:** Ece E15, Dilruba D17
-- [ ] **E14** · 2 Ocak - 3 Ocak · Rapor: veri seti, ön işleme, M2
-  - **Durum:** ⛔ BEKLE, önce: Ece E9 (modelDegisim.m)
+- [ ] **E15** · 4 Ocak · Rapor: M2 ve sonuçlar; her sayıyı kodla karşılaştır
+  - **Durum:** ⛔ BEKLE, önce: Ece E14 (rapor: veri seti, ön işleme); Ece E9 (modelDegisim.m); Ece E13 (1. bölgenin yorumu); Dilruba D13 (hata grafikleri); Dilruba D11 (özellik katkısı)
   - **Yapıldı:** -
-  - **Önce:** Ece E9
-  - **Bitti sayılması için:** Bölümler ortak dosyada
-  - **Bunu bekleyen:** Ece E15
-- [ ] **E15** · 4 Ocak · Rapor: sonuçlar; her sayıyı kodla karşılaştır
-  - **Durum:** ⛔ BEKLE, önce: Ece E14 (rapor: veri seti, ön işleme, M2); Ece E13 (1. bölgenin yorumu); Dilruba D13 (hata grafikleri); Dilruba D11 (özellik katkısı)
-  - **Yapıldı:** -
-  - **Önce:** Ece E14, Ece E13, Dilruba D13, Dilruba D11
+  - **Önce:** Ece E14, Ece E9, Ece E13, Dilruba D13, Dilruba D11
   - **Bitti sayılması için:** Bütün sayılar koddan
   - **Bunu bekleyen:** Zümre Z17, Ece E17
 - [ ] **E16** · 4 Ocak · Raporun tamamını oku, hataları düzelt
@@ -116,7 +158,7 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
   - **Bitti sayılması için:** Okundu
   - **Bunu bekleyen:** Zümre Z20
 - [ ] **E17** · 5 Ocak · Slaytlar: veri seti, ön işleme, M2
-  - **Durum:** ⛔ BEKLE, önce: Ece E15 (rapor: sonuçlar)
+  - **Durum:** ⛔ BEKLE, önce: Ece E15 (rapor: M2 ve sonuçlar)
   - **Yapıldı:** -
   - **Önce:** Ece E15
   - **Bitti sayılması için:** 8 dakikalık bölüm
@@ -147,11 +189,11 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
 
 ### Bireysel çalışma: Ece
 
-- [ ] **EB1** · 27 Aralık - 28 Aralık · Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)
+- [ ] **EB1** · 1 Ocak - 2 Ocak · Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)
   - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Bitti sayılması için:** Üç satır örneği bakmadan yazdım
-- [ ] **EB2** · 29 Aralık - 31 Aralık · Çalış: iç içe for ve if (Döngü s.12-22)
+- [ ] **EB2** · 1 Ocak - 3 Ocak · Çalış: iç içe for ve if (Döngü s.12-22)
   - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Bitti sayılması için:** Ağırlık arama döngüsünü kâğıtta anlattım
@@ -195,49 +237,49 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
   - **Yapıldı:** 31 Aralık 2026 11:57, Dilruba (Claude yardımıyla)
   - **Önce:** Ece E5, Zümre Z5
   - **Bitti sayılması için:** 8.567 satır
-  - **Bunu bekleyen:** Ece E8, Zümre Z7, Dilruba D7
-- [ ] **D6** · 30 Aralık · veriBol.m'yi incele
-  - **Durum:** ⛔ BEKLE, önce: Zümre Z7 (veriBol.m)
-  - **Yapıldı:** -
-  - **Önce:** Zümre Z7
-  - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
-  - **Bunu bekleyen:** Ece E9, Dilruba D8, Zümre Z9, Dilruba D10
+  - **Bunu bekleyen:** Ece E8, Dilruba D7, Zümre Z7
 - [x] **D7** · 30 Aralık · kontroller.m: 3. denetim (kayıtlar beklenen zamanda mı)
   - **Durum:** ✅ BİTTİ
   - **Yapıldı:** 31 Aralık 2026 12:10, Dilruba (Claude yardımıyla)
   - **Önce:** Ece E7, Dilruba D5
   - **Bitti sayılması için:** Denetim hatasız geçiyor
   - **Bunu bekleyen:** Ece E12
-- [ ] **D8** · 31 Aralık · modelProfil.m (M1): gün türü ve saat ortalaması
-  - **Durum:** ⛔ BEKLE, önce: Zümre Z7 (veriBol.m); Dilruba D6 (veriBol.m incelemesi)
+- [ ] **D8** · 1 Ocak · modelProfil.m (M1): gün türü ve saat ortalaması
+  - **Durum:** ⛔ BEKLE, önce: Zümre Z3 (performansHesapla.m); Zümre Z7 (veriBol.m)
   - **Yapıldı:** -
-  - **Önce:** Zümre Z7, Dilruba D6
-  - **Bitti sayılması için:** Üç bölgenin doğrulama RMSE'si
-  - **Bunu bekleyen:** Zümre Z11, Dilruba D16
-- [ ] **D9** · 31 Aralık · modelDegisim.m'yi incele
+  - **Önce:** Zümre Z3, Zümre Z7
+  - **Bitti sayılması için:** Üç bölgenin doğrulama RMSE'si yukarıdaki RMSE tablosuyla aynı
+  - **Bunu bekleyen:** Zümre Z11, Dilruba D12, Ece E11, Dilruba D16
+- [ ] **D10** · 1 Ocak - 2 Ocak · kesifGrafik.m: eğitim verisinin grafikleri
+  - **Durum:** ⛔ BEKLE, önce: Zümre Z7 (veriBol.m)
+  - **Yapıldı:** -
+  - **Önce:** Zümre Z7
+  - **Bitti sayılması için:** Başlık, eksen adları ve ızgara tam
+  - **Bunu bekleyen:** Ece E10, Dilruba D16
+- [ ] **D6** · 1 Ocak - 2 Ocak · veriBol.m'yi incele
+  - **Durum:** ⛔ BEKLE, önce: Zümre Z7 (veriBol.m)
+  - **Yapıldı:** -
+  - **Önce:** Zümre Z7
+  - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
+  - **Bunu bekleyen:** Zümre Z12
+- [ ] **D9** · 2 Ocak · modelDegisim.m'yi incele
   - **Durum:** ⛔ BEKLE, önce: Ece E9 (modelDegisim.m)
   - **Yapıldı:** -
   - **Önce:** Ece E9
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
-  - **Bunu bekleyen:** Zümre Z10, Dilruba D11
-- [ ] **D10** · 31 Aralık - 1 Ocak · kesifGrafik.m: eğitim verisinin grafikleri
-  - **Durum:** ⛔ BEKLE, önce: Zümre Z7 (veriBol.m); Dilruba D6 (veriBol.m incelemesi)
-  - **Yapıldı:** -
-  - **Önce:** Zümre Z7, Dilruba D6
-  - **Bitti sayılması için:** Başlık, eksen adları ve ızgara tam
-  - **Bunu bekleyen:** Ece E10, Dilruba D16
-- [ ] **D11** · 2 Ocak · Özellik katkısı: w1 = 0, w2 = 0 ve sıcaklık denemesi
-  - **Durum:** ⛔ BEKLE, önce: Ece E9 (modelDegisim.m); Dilruba D9 (modelDegisim.m incelemesi)
-  - **Yapıldı:** -
-  - **Önce:** Ece E9, Dilruba D9
-  - **Bitti sayılması için:** Katkı tablosu hazır
-  - **Bunu bekleyen:** Zümre Z12, Ece E15
+  - **Bunu bekleyen:** Zümre Z12
 - [ ] **D12** · 2 Ocak · hataAnalizi.m: saat, gün, bölge, düzey, en kötü 10
-  - **Durum:** ⛔ BEKLE, önce: Ece E11 (model seçimi)
+  - **Durum:** ⛔ BEKLE, önce: Zümre Z3 (performansHesapla.m); Zümre Z7 (veriBol.m); Dilruba D8 (modelProfil.m)
   - **Yapıldı:** -
-  - **Önce:** Ece E11
+  - **Önce:** Zümre Z3, Zümre Z7, Dilruba D8
   - **Bitti sayılması için:** Doğrulama verisinde çalışıyor
   - **Bunu bekleyen:** Zümre Z13, Dilruba D13
+- [ ] **D11** · 2 Ocak · Özellik katkısı: w1 = 0, w2 = 0 ve sıcaklık denemesi
+  - **Durum:** ⛔ BEKLE, önce: Ece E9 (modelDegisim.m)
+  - **Yapıldı:** -
+  - **Önce:** Ece E9
+  - **Bitti sayılması için:** Katkı tablosu hazır
+  - **Bunu bekleyen:** Zümre Z12, Ece E15
 - [ ] **D13** · 3 Ocak · Test sonucunun hata grafikleri ve Pareto
   - **Durum:** ⛔ BEKLE, önce: Dilruba D12 (hataAnalizi.m); Zümre Z12 (test sonucu); Zümre Z13 (hataAnalizi.m incelemesi)
   - **Yapıldı:** -
@@ -250,7 +292,7 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
   - **Önce:** Dilruba D13
   - **Bitti sayılması için:** Bulgu ve olası neden ayrı yazıldı
   - **Bunu bekleyen:** Dilruba D17
-- [ ] **D15** · 2 Ocak - 3 Ocak · main.m'yi kendi bilgisayarında çalıştır
+- [ ] **D15** · 3 Ocak · main.m'yi kendi bilgisayarında çalıştır
   - **Durum:** ⛔ BEKLE, önce: Ece E12 (main.m)
   - **Yapıldı:** -
   - **Önce:** Ece E12
@@ -294,11 +336,11 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
 
 ### Bireysel çalışma: Dilruba
 
-- [ ] **DB1** · 27 Aralık - 28 Aralık · Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)
+- [ ] **DB1** · 1 Ocak - 2 Ocak · Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)
   - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Bitti sayılması için:** Hafta sonunu bulan satırı bakmadan yazdım
-- [ ] **DB2** · 29 Aralık - 31 Aralık · Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7)
+- [ ] **DB2** · 1 Ocak - 3 Ocak · Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7)
   - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Bitti sayılması için:** Başlıklı bir grafik çizdim
@@ -328,12 +370,6 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
   - **Önce:** Ece E3
   - **Bitti sayılması için:** Depo açılıyor; MATLAB R2020a veya yenisi
   - **Bunu bekleyen:** Zümre Z3
-- [ ] **Z3** · 27 Aralık · performansHesapla.m: MAE, RMSE, MAPE, R²
-  - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
-  - **Önce:** Zümre Z2, Ece E2, Dilruba D1, Zümre Z1
-  - **Bitti sayılması için:** Elle hesaplanan küçük örnekle aynı sonuç
-  - **Bunu bekleyen:** Zümre Z6, Ece E6
 - [x] **Z4** · 27 Aralık - 28 Aralık · veriYukle.m'yi kendi bilgisayarında çalıştır ve incele
   - **Durum:** ✅ BİTTİ
   - **Yapıldı:** 26 Aralık 2026 20:03, Zümre (Ece bildirdi)
@@ -346,53 +382,59 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
   - **Önce:** Ece E5
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Dilruba D5, Ece E7
-- [ ] **Z6** · 28 Aralık · referansTahmin.m: R1 ve R2
+- [ ] **Z3** · 1 Ocak · performansHesapla.m: MAE, RMSE, MAPE, R²
+  - **Durum:** ▶ BAŞLA
+  - **Yapıldı:** -
+  - **Önce:** Zümre Z2, Ece E2, Dilruba D1, Zümre Z1
+  - **Bitti sayılması için:** [100 120 140] ve [110 120 130] için 6,667 / 8,165 / 5,714 / 0,750
+  - **Bunu bekleyen:** Zümre Z6, Ece E9, Dilruba D8, Ece E6, Zümre Z9, Dilruba D12
+- [ ] **Z6** · 1 Ocak · referansTahmin.m: R1 ve R2
   - **Durum:** ⛔ BEKLE, önce: Zümre Z3 (performansHesapla.m)
   - **Yapıldı:** -
   - **Önce:** Zümre Z3
-  - **Bitti sayılması için:** İki tahmin sütunu üretiyor
+  - **Bitti sayılması için:** 8.567 satırlık iki tahmin sütunu üretiyor
   - **Bunu bekleyen:** Ece E6, Zümre Z9
-- [ ] **Z7** · 30 Aralık · veriBol.m: zaman sırasıyla böl
+- [ ] **Z7** · 1 Ocak · veriBol.m: zaman sırasıyla böl
   - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Önce:** Dilruba D5, Ece E8
   - **Bitti sayılması için:** 5.996 / 1.285 / 1.286 satır
-  - **Bunu bekleyen:** Dilruba D6, Zümre Z8, Ece E9, Dilruba D8, Zümre Z9, Dilruba D10
-- [ ] **Z8** · 30 Aralık · kontroller.m: 4. denetim (bölmelerin tarih sırası)
+  - **Bunu bekleyen:** Zümre Z8, Ece E9, Dilruba D8, Dilruba D10, Dilruba D6, Zümre Z9, Dilruba D12
+- [ ] **Z8** · 1 Ocak · kontroller.m: 4. denetim (bölmelerin tarih ve satır sırası)
   - **Durum:** ⛔ BEKLE, önce: Zümre Z7 (veriBol.m)
   - **Yapıldı:** -
   - **Önce:** Ece E7, Zümre Z7
-  - **Bitti sayılması için:** Denetim hatasız geçiyor
+  - **Bitti sayılması için:** Denetim hatasız geçiyor; yeri değişen satırı yakalıyor
   - **Bunu bekleyen:** Ece E12
-- [ ] **Z9** · 31 Aralık · R1 ve R2'nin doğrulama sonuçlarını çıkar
-  - **Durum:** ⛔ BEKLE, önce: Zümre Z6 (referansTahmin.m); Zümre Z7 (veriBol.m); Dilruba D6 (veriBol.m incelemesi); Ece E6 (performansHesapla.m ve referansTahmin.m incelemesi)
+- [ ] **Z9** · 2 Ocak · R1 ve R2'nin doğrulama sonuçlarını çıkar
+  - **Durum:** ⛔ BEKLE, önce: Zümre Z3 (performansHesapla.m); Zümre Z6 (referansTahmin.m); Zümre Z7 (veriBol.m)
   - **Yapıldı:** -
-  - **Önce:** Zümre Z6, Zümre Z7, Dilruba D6, Ece E6
-  - **Bitti sayılması için:** Üç bölgenin doğrulama RMSE'si
+  - **Önce:** Zümre Z3, Zümre Z6, Zümre Z7
+  - **Bitti sayılması için:** Üç bölgenin doğrulama RMSE'si yukarıdaki RMSE tablosuyla aynı
   - **Bunu bekleyen:** Ece E11, Zümre Z16
-- [ ] **Z10** · 1 Ocak · modelSaatlik.m (M3): ağırlıkları her saat için ara
-  - **Durum:** ⛔ BEKLE, önce: Ece E9 (modelDegisim.m); Dilruba D9 (modelDegisim.m incelemesi)
+- [ ] **Z10** · 2 Ocak · modelSaatlik.m (M3): ağırlıkları her saat için ara
+  - **Durum:** ⛔ BEKLE, önce: Ece E9 (modelDegisim.m)
   - **Yapıldı:** -
-  - **Önce:** Ece E9, Dilruba D9
-  - **Bitti sayılması için:** Üç bölgenin doğrulama RMSE'si
+  - **Önce:** Ece E9
+  - **Bitti sayılması için:** Üç bölgenin doğrulama RMSE'si yukarıdaki RMSE tablosuyla aynı
   - **Bunu bekleyen:** Ece E10, Ece E11, Zümre Z16
-- [ ] **Z11** · 1 Ocak · modelProfil.m'yi incele
+- [ ] **Z11** · 2 Ocak · modelProfil.m'yi incele
   - **Durum:** ⛔ BEKLE, önce: Dilruba D8 (modelProfil.m)
   - **Yapıldı:** -
   - **Önce:** Dilruba D8
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
-  - **Bunu bekleyen:** Ece E11
-- [ ] **Z12** · 2 Ocak · Seçilen modeli test verisinde BİR KEZ çalıştır
-  - **Durum:** ⛔ BEKLE, önce: Ece E12 (main.m); Dilruba D11 (özellik katkısı)
-  - **Yapıldı:** -
-  - **Önce:** Ece E12, Dilruba D11
-  - **Bitti sayılması için:** Test tablosu results/ içinde
-  - **Bunu bekleyen:** Dilruba D13
-- [ ] **Z13** · 2 Ocak - 3 Ocak · hataAnalizi.m'yi incele
+  - **Bunu bekleyen:** Zümre Z12
+- [ ] **Z13** · 2 Ocak · hataAnalizi.m'yi incele
   - **Durum:** ⛔ BEKLE, önce: Dilruba D12 (hataAnalizi.m)
   - **Yapıldı:** -
   - **Önce:** Dilruba D12
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
+  - **Bunu bekleyen:** Zümre Z12, Dilruba D13
+- [ ] **Z12** · 3 Ocak · Seçilen modeli test verisinde BİR KEZ çalıştır
+  - **Durum:** ⛔ BEKLE, önce: Ece E12 (main.m); Dilruba D11 (özellik katkısı); Ece E6 (performansHesapla.m ve referansTahmin.m incelemesi); Dilruba D6 (veriBol.m incelemesi); Dilruba D9 (modelDegisim.m incelemesi); Ece E10 (modelSaatlik.m ve kesifGrafik.m incelemesi); Zümre Z11 (modelProfil.m incelemesi); Zümre Z13 (hataAnalizi.m incelemesi)
+  - **Yapıldı:** -
+  - **Önce:** Ece E12, Dilruba D11, Ece E6, Dilruba D6, Dilruba D9, Ece E10, Zümre Z11, Zümre Z13
+  - **Bitti sayılması için:** Test tablosu results/ içinde
   - **Bunu bekleyen:** Dilruba D13
 - [ ] **Z14** · 3 Ocak · 3. bölgenin yorumu: nerede ve neden hata var?
   - **Durum:** ⛔ BEKLE, önce: Dilruba D13 (hata grafikleri)
@@ -400,7 +442,7 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
   - **Önce:** Dilruba D13
   - **Bitti sayılması için:** Bulgu ve olası neden ayrı yazıldı
   - **Bunu bekleyen:** Dilruba D17
-- [ ] **Z15** · 2 Ocak - 3 Ocak · main.m'yi kendi bilgisayarında çalıştır
+- [ ] **Z15** · 3 Ocak · main.m'yi kendi bilgisayarında çalıştır
   - **Durum:** ⛔ BEKLE, önce: Ece E12 (main.m)
   - **Yapıldı:** -
   - **Önce:** Ece E12
@@ -413,7 +455,7 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
   - **Bitti sayılması için:** Bölümler ortak dosyada
   - **Bunu bekleyen:** Zümre Z17
 - [ ] **Z17** · 4 Ocak · Rapor: özet, sınırlar, sonuç; bölümleri birleştir
-  - **Durum:** ⛔ BEKLE, önce: Zümre Z16 (rapor: problem, bölme, ölçütler, referanslar, M3); Ece E15 (rapor: sonuçlar); Dilruba D17 (rapor: tartışma)
+  - **Durum:** ⛔ BEKLE, önce: Zümre Z16 (rapor: problem, bölme, ölçütler, referanslar, M3); Ece E15 (rapor: M2 ve sonuçlar); Dilruba D17 (rapor: tartışma)
   - **Yapıldı:** -
   - **Önce:** Zümre Z16, Ece E15, Dilruba D17
   - **Bitti sayılması için:** Tek rapor dosyası
@@ -444,11 +486,11 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
 
 ### Bireysel çalışma: Zümre
 
-- [ ] **ZB1** · 27 Aralık - 28 Aralık · Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)
+- [ ] **ZB1** · 1 Ocak - 2 Ocak · Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)
   - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Bitti sayılması için:** RMSE fonksiyonunu bakmadan yazdım
-- [ ] **ZB2** · 29 Aralık - 31 Aralık · Çalış: iç içe for ve if (Döngü s.12-22)
+- [ ] **ZB2** · 1 Ocak - 3 Ocak · Çalış: iç içe for ve if (Döngü s.12-22)
   - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Bitti sayılması için:** Ağırlık arama döngüsünü kâğıtta anlattım
