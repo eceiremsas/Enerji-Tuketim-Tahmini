@@ -14,7 +14,7 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
 | Kişi | Biten | Şu an başlayabileceği işler |
 |---|---|---|
 | Ece | 10 / 25 | **EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
-| Dilruba | 6 / 25 | **D8** modelProfil.m (M1): gün türü ve saat ortalaması<br>**D10** kesifGrafik.m: eğitim verisinin grafikleri<br>**D6** veriBol.m'yi incele<br>**D9** modelDegisim.m'yi incele |
+| Dilruba | 10 / 25 | **D6** veriBol.m'yi incele<br>**D9** modelDegisim.m'yi incele<br>**D16** Rapor: keşif, özellikler, M1 |
 | Zümre | 9 / 27 | **Z9** R1 ve R2'nin doğrulama sonuçlarını çıkar<br>**Z10** modelSaatlik.m (M3): ağırlıkları her saat için ara<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
 
 ## Hazır kodlar nereden alınacak?
@@ -260,9 +260,9 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Önce:** Ece E7, Dilruba D5
   - **Bitti sayılması için:** Denetim hatasız geçiyor
   - **Bunu bekleyen:** Ece E12
-- [ ] **D8** · 1 Ocak · modelProfil.m (M1): gün türü ve saat ortalaması
-  - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+- [x] **D8** · 1 Ocak · modelProfil.m (M1): gün türü ve saat ortalaması
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 1 Ocak 2027 16:08, Dilruba (Claude yardımıyla)
   - **Önce:** Zümre Z3, Zümre Z7
   - **Bitti sayılması için:** Üç bölgenin doğrulama RMSE'si yukarıdaki RMSE tablosuyla aynı
   - **Nasıl yapılacak:**
@@ -272,9 +272,9 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
     4. Değiştir: `B.saat` yerine `F.saat`, `B.haftaSonu` yerine `F.haftaSonu`, `B.y` yerine `F{:, 7+bolge}`. Tahmin 8.567 satırın hepsi için hesaplansın
     5. Başına yaz: `Yazan: Zümre UYKUN, uyarlayan: Dilruba TAN`
   - **Bunu bekleyen:** Zümre Z11, Dilruba D12, Ece E11, Dilruba D16
-- [ ] **D10** · 1 Ocak - 2 Ocak · kesifGrafik.m: eğitim verisinin grafikleri
-  - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+- [x] **D10** · 1 Ocak - 2 Ocak · kesifGrafik.m: eğitim verisinin grafikleri
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 1 Ocak 2027 16:08, Dilruba (Claude yardımıyla)
   - **Önce:** Zümre Z7
   - **Bitti sayılması için:** Başlık, eksen adları ve ızgara tam
   - **Nasıl yapılacak:**
@@ -296,9 +296,9 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Önce:** Ece E9
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Zümre Z12
-- [ ] **D12** · 2 Ocak · hataAnalizi.m: saat, gün, bölge, düzey, en kötü 10
-  - **Durum:** ⛔ BEKLE, önce: Dilruba D8 (modelProfil.m)
-  - **Yapıldı:** -
+- [x] **D12** · 2 Ocak · hataAnalizi.m: saat, gün, bölge, düzey, en kötü 10
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 1 Ocak 2027 16:08, Dilruba (Claude yardımıyla)
   - **Önce:** Zümre Z3, Zümre Z7, Dilruba D8
   - **Bitti sayılması için:** Doğrulama verisinde çalışıyor
   - **Nasıl yapılacak:**
@@ -310,9 +310,9 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
     6. Yalnızca doğrulama satırlarıyla dene, test verisine dokunma
     7. Başına yaz: `Yazan: Zümre UYKUN, uyarlayan: Dilruba TAN`
   - **Bunu bekleyen:** Zümre Z13, Dilruba D13
-- [ ] **D11** · 2 Ocak · Özellik katkısı: w1 = 0, w2 = 0 ve sıcaklık denemesi
-  - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+- [x] **D11** · 2 Ocak · Özellik katkısı: w1 = 0, w2 = 0 ve sıcaklık denemesi
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 1 Ocak 2027 16:08, Dilruba (Claude yardımıyla)
   - **Önce:** Ece E9
   - **Bitti sayılması için:** Katkı tablosu hazır
   - **Bunu bekleyen:** Zümre Z12, Ece E15
@@ -335,7 +335,7 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Bitti sayılması için:** Aynı sonuçlar çıktı
   - **Bunu bekleyen:** Zümre Z20
 - [ ] **D16** · 2 Ocak - 3 Ocak · Rapor: keşif, özellikler, M1
-  - **Durum:** ⛔ BEKLE, önce: Dilruba D8 (modelProfil.m); Dilruba D10 (kesifGrafik.m)
+  - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Önce:** Dilruba D8, Dilruba D10
   - **Bitti sayılması için:** Bölümler `rapor/` klasöründe
