@@ -487,9 +487,9 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
     4. Bu dosyaları ve `main.m`'yi `ozellik/ana-program` dalına ekle, pull request aç
     5. Sonuca bakıp model veya ağırlık değiştirme
   - **Bunu bekleyen:** Dilruba D13, Zümre Z23
-- [ ] **Z14** · 3 Ocak · 3. bölgenin yorumu: nerede ve neden hata var?
-  - **Durum:** ⛔ BEKLE, önce: Dilruba D13 (hata grafikleri)
-  - **Yapıldı:** -
+- [x] **Z14** · 3 Ocak · 3. bölgenin yorumu: nerede ve neden hata var?
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 1 Ocak 2027 22:42, Zümre (Claude yardımıyla)
   - **Önce:** Dilruba D13
   - **Bitti sayılması için:** Bulgu ve olası neden ayrı yazıldı
   - **Bunu bekleyen:** Dilruba D17
