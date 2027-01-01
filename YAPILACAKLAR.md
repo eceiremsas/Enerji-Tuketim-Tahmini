@@ -475,9 +475,9 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Önce:** Dilruba D12
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Zümre Z12, Dilruba D13
-- [ ] **Z12** · 3 Ocak · Seçilen modeli test verisinde BİR KEZ çalıştır
-  - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+- [x] **Z12** · 3 Ocak · Seçilen modeli test verisinde BİR KEZ çalıştır
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 1 Ocak 2027 22:24, Zümre (Claude yardımıyla)
   - **Önce:** Ece E12, Dilruba D11, Ece E6, Dilruba D6, Dilruba D9, Ece E10, Zümre Z11, Zümre Z13
   - **Bitti sayılması için:** Test tablosu results/ içinde
   - **Nasıl yapılacak:**
@@ -493,9 +493,9 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Önce:** Dilruba D13
   - **Bitti sayılması için:** Bulgu ve olası neden ayrı yazıldı
   - **Bunu bekleyen:** Dilruba D17
-- [ ] **Z15** · 3 Ocak · main.m'yi kendi bilgisayarında çalıştır
-  - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+- [x] **Z15** · 3 Ocak · main.m'yi kendi bilgisayarında çalıştır
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 1 Ocak 2027 22:24, Zümre (Claude yardımıyla)
   - **Önce:** Ece E12
   - **Bitti sayılması için:** Aynı sonuçlar çıktı
   - **Bunu bekleyen:** Zümre Z20
