@@ -13,9 +13,9 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
 
 | Kişi | Biten | Şu an başlayabileceği işler |
 |---|---|---|
-| Ece | 12 / 25 | **E10** modelSaatlik.m ve kesifGrafik.m'yi incele<br>**EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
+| Ece | 13 / 25 | **EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
 | Dilruba | 13 / 25 | **D15** main.m'yi kendi bilgisayarında çalıştır<br>**DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)<br>**DB2** Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7) |
-| Zümre | 14 / 27 | **Z15** main.m'yi kendi bilgisayarında çalıştır<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
+| Zümre | 14 / 27 | **Z12** Seçilen modeli test verisinde BİR KEZ çalıştır<br>**Z15** main.m'yi kendi bilgisayarında çalıştır<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
 
 ## Hazır kodlar nereden alınacak?
 
@@ -126,9 +126,9 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Önce:** Zümre Z3, Zümre Z6
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Zümre Z12
-- [ ] **E10** · 2 Ocak · modelSaatlik.m ve kesifGrafik.m'yi incele
-  - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+- [x] **E10** · 2 Ocak · modelSaatlik.m ve kesifGrafik.m'yi incele
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 1 Ocak 2027 19:37, Ece (Claude yardımıyla)
   - **Önce:** Zümre Z10, Dilruba D10
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Zümre Z12
@@ -476,7 +476,7 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Zümre Z12, Dilruba D13
 - [ ] **Z12** · 3 Ocak · Seçilen modeli test verisinde BİR KEZ çalıştır
-  - **Durum:** ⛔ BEKLE, önce: Ece E10 (modelSaatlik.m ve kesifGrafik.m incelemesi)
+  - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Önce:** Ece E12, Dilruba D11, Ece E6, Dilruba D6, Dilruba D9, Ece E10, Zümre Z11, Zümre Z13
   - **Bitti sayılması için:** Test tablosu results/ içinde
