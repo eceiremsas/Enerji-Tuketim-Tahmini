@@ -33,7 +33,7 @@ function katki = ozellikKatkisi(F, egitim, dogrulama)
 %   fullfile, mkdir          MATLAB_Files s.8
 %   mantıksal indeks         CEN319_AraSinav_Uygulama soru 4
 %   zeros                    Matlab_Giris s.33
-%   cell                     MATLAB_Files s.25
+%   { ; } hücre dizisi       MATLAB_Files s.35
 %   if, for, ~=              Loops and Conditional Statements s.13, s.22, s.31
 %   iç içe for               Görüntü İşleme s.34, CEN319_AraSinav_Uygulama s.6
 %   [~, x] (çıktı atlama)    Görüntü İşleme s.40
@@ -43,8 +43,9 @@ if exist('results', 'dir') ~= 7
 end
 
 agirlik = 0:0.05:1;             % modelDegisim.m ile aynı değerler
-adlar = {'M2'; 'w1 = 0'; 'w2 = 0'; 'M2 + sicaklik'};
-deneme = cell(12, 1);
+deneme = {'M2'; 'w1 = 0'; 'w2 = 0'; 'M2 + sicaklik'; ...    % 1. bölge
+          'M2'; 'w1 = 0'; 'w2 = 0'; 'M2 + sicaklik'; ...    % 2. bölge
+          'M2'; 'w1 = 0'; 'w2 = 0'; 'M2 + sicaklik'};       % 3. bölge
 R = zeros(12, 5);               % bolge, w1, w2, w3, RMSE
 
 for bolge = 1:3
@@ -63,7 +64,6 @@ for bolge = 1:3
         [~, RMSE] = performansHesapla(gercek(dogrulama), tahmin(dogrulama));
 
         k = 4*(bolge-1) + d;
-        deneme{k} = adlar{d};
         R(k, :) = [bolge, w1, w2, w3, RMSE];
     end
 end
