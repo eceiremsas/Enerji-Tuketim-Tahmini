@@ -2,7 +2,7 @@
 
 Fas'ın Tetouan şehrinin üç bölgesi için saatlik elektrik tüketimini MATLAB ile tahmin eden CEN319 dersi final projesi.
 
-**Durum:** Veri okuma, ön işleme, özellikler, veri bölme, hata ölçütleri, referans tahminler, dört denetim, üç model, keşif grafikleri, hata analizi kodu ve `main.m` hazır. Modeller doğrulama verisinde karşılaştırıldı ve M2 seçildi. Sırada test ve sonuçların yorumu var. Güncel işler: [YAPILACAKLAR.md](YAPILACAKLAR.md)
+**Durum:** Veri okuma, ön işleme, özellikler, veri bölme, hata ölçütleri, referans tahminler, dört denetim, üç model, keşif grafikleri, hata analizi kodu ve `main.m` hazır. Modeller doğrulama verisinde karşılaştırıldı ve M2 seçildi. Test bir kez yapıldı, M2 üç bölgede de iki referansı geçti. Sırada hata grafiklerinin kontrolü ve 1. ile 2. bölgenin yorumu var. Güncel işler: [YAPILACAKLAR.md](YAPILACAKLAR.md)
 
 ## Amaç
 
@@ -65,7 +65,18 @@ Doğrulama verisindeki RMSE değerleri (kW). Test verisi bu seçimde kullanılma
 - M3, 1. ve 2. bölgede yüzde birden az farkla öndedir; 3. bölgede M2'nin hatası yaklaşık yüzde 3 daha düşüktür.
 - M2'nin 2, M3'ün 48 ağırlığı vardır. Sonuçlar bu kadar yakınken daha basit olanı açıklamak da kolaydır.
 
-Test sonucu, test bir kez çalıştırılınca buraya eklenecek.
+## Test sonucu
+
+Model seçildikten sonra test verisinde bir kez ölçüldü. RMSE değerleri (kW):
+
+| Bölge | R1 | R2 | M1 | M2 | M3 |
+|---|---|---|---|---|---|
+| 1 | 2.300,1 | 1.434,9 | 4.771,4 | **570,9** | 604,8 |
+| 2 | 2.021,4 | 1.703,8 | 3.947,2 | **496,4** | 534,1 |
+| 3 | 1.338,8 | 1.315,9 | 8.673,4 | **519,2** | 523,2 |
+| Ortalama | 1.886,8 | 1.484,9 | 5.797,3 | **528,8** | 554,1 |
+
+M2'nin hatası, iki referansın iyisinden bölge sırasıyla %60,2, %70,9 ve %60,5 daha düşüktür. Başarı ölçütü üç bölgede de sağlandı. Dört ölçütün hepsi: `results/test_sonuclari.csv`
 
 ## Klasör yapısı
 
@@ -89,9 +100,9 @@ git clone https://github.com/eceiremsas/Enerji-Tuketim-Tahmini.git
 
 ## Çalıştırma
 
-MATLAB'da proje klasöründeyken `main` yazın. Veri okuma, denetimler, keşif grafikleri, özellik katkısı ve model seçimi sırayla çalışır; tablo ve grafikler `results/` klasörüne yazılır. Yaklaşık bir buçuk dakika sürer.
+MATLAB'da proje klasöründeyken `main` yazın. Veri okuma, denetimler, keşif grafikleri, özellik katkısı, model seçimi, test ve hata analizi sırayla çalışır; tablo ve grafikler `results/` klasörüne yazılır. Yaklaşık iki dakika sürer.
 
-Test bölümü kapalı gelir (`main.m` içinde `testCalistir = 0`). Test bir kez, model seçildikten sonra ölçülür.
+Model seçilene kadar test bölümü kapalıydı (`main.m` içinde `testCalistir = 0`). Seçimden sonra açıldı; artık `main` aynı test sonucunu yeniden üretir. Bu sonuca bakılarak model veya ağırlık değiştirilmedi.
 
 Arayüzü açmak için MATLAB'da proje klasöründeyken `enerjiGUI` yazın. Bölge, yöntem, dönem ve hafta seçilir; gerçek tüketim, tahmin ve hata çizilir.
 
