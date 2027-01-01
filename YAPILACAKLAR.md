@@ -15,14 +15,14 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
 |---|---|---|
 | Ece | 8 / 25 | **E9** modelDegisim.m (M2): iki ağırlığı döngüyle ara<br>**E14** Rapor: veri seti, ön işleme<br>**EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
 | Dilruba | 6 / 25 | **D8** modelProfil.m (M1): gün türü ve saat ortalaması<br>**D10** kesifGrafik.m: eğitim verisinin grafikleri<br>**D6** veriBol.m'yi incele<br>**DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31) |
-| Zümre | 8 / 25 | **Z9** R1 ve R2'nin doğrulama sonuçlarını çıkar<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
+| Zümre | 9 / 27 | **Z9** R1 ve R2'nin doğrulama sonuçlarını çıkar<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
 
 ## Hazır kodlar nereden alınacak?
 
 Bazı dosyaların ilk hâli Zümre'nin deposunda hazır: [zumre-uykun/enerji-tuketimi-tahmini](https://github.com/zumre-uykun/enerji-tuketimi-tahmini). Hangi dosyayı kimin alacağı, hangi adla ekleyeceği ve neyi değiştireceği kendi işinin altındaki **Nasıl yapılacak** bölümünde yazar.
 
 - Yalnızca kendi işinde yazan dosyayı al: bağlantıyı aç, kodu kopyala, bu depoda kendi dalına ekle. İki depoyu git ile birleştirme.
-- Alınmayacaklar: `veriYukle`, `onIsle`, `ozellikCikar`, `modelRegresyon`, `modelGenis`, `enerjiGUI`, `testEt`, `yeniSekil` ve veri dosyası.
+- Alınmayacaklar: `veriYukle`, `onIsle`, `ozellikCikar`, `modelRegresyon`, `modelGenis`, `testEt`, `yeniSekil` ve veri dosyası.
 - Sayıları elle yazma. Kod bu depodaki `data/raw` verisiyle çalışınca aşağıdaki RMSE tablosundaki değerler çıkmalı.
 
 ## Güncel takvim: 1-5 Ocak
@@ -33,7 +33,7 @@ Modeller planlanandan geç kaldığı için kalan işler 1 Ocak'ta yeniden sıra
 |---|---|---|---|---|
 | 1 Ocak | E9 (M2), E14 | D8 (M1), D10 | **Z3, Z7 (önce bunlar)**, Z6, Z8 | M1 ve M2 çalışıyor |
 | 2 Ocak | E6, E10, E11, E12, E14 | D6, D9, D10, D11, D12 | Z9, Z10 (M3), Z11, Z13 | Model seçildi, `main.m` çalışıyor |
-| 3 Ocak | E13 | D13, D14, D15, D16 | Z12 (test, bir kez), Z14, Z15, Z16 | Test sonucu, grafikler ve yorumlar hazır |
+| 3 Ocak | E13 | D13, D14, D15, D16 | Z12 (test, bir kez), Z14, Z15, Z16, Z23 | Test sonucu, grafikler ve yorumlar hazır |
 | 4 Ocak | E15, E16 | D17, D18 | Z17 | Rapor bitti |
 | 5 Ocak | E17, E18 | D19, D20 | Z18, Z19, Z20 | Sunum ve iki prova bitti |
 
@@ -54,6 +54,8 @@ Herkes aynı düzeni kullanırsa dosyalar `main.m` içinde doğrudan birleşir. 
 | `kesifGrafik.m` | Dilruba | `kesifGrafik(F, egitim)` |
 | `hataAnalizi.m` | Dilruba | `hataAnalizi(F, egitim, satirlar, tahmin, bolge)` |
 | `kontroller.m` | Ortak | `kontroller(dosya, T, S, F, egitim, dogrulama, test)` |
+
+`enerjiGUI.m` (Zümre) isteğe bağlı bonus arayüzdür. Slaytlarda olmayan arayüz komutları yalnızca bu dosyada kullanılabilir; diğer bütün dosyalarda kural aynıdır.
 
 `F` içinde `bolge` numaralı bölgenin sütunları: tüketim `7+bolge`, önceki saat `13+bolge`, dünkü artış `16+bolge`, geçen haftaki artış `19+bolge`.
 
@@ -147,8 +149,9 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Nasıl yapılacak:**
     1. Zümre'nin deposundaki [`main.m`](https://github.com/zumre-uykun/enerji-tuketimi-tahmini/blob/5a71078/main.m) dosyasını aç, yalnızca akışını örnek al
     2. Bu depoya `main.m` adıyla, `ozellik/ana-program` dalına ekle
-    3. Yukarıdaki ortak düzendeki fonksiyonları çağır. Alma: `modelRegresyon`, `modelGenis`, `enerjiGUI`, `kron` ve `yeniSekil` geçen satırlar
-    4. Başına yaz: `Yazan: Ece İrem ŞAŞ`, altına `Akış taslağı: Zümre UYKUN`
+    3. Yukarıdaki ortak düzendeki fonksiyonları çağır. Alma: `modelRegresyon`, `modelGenis`, `kron` ve `yeniSekil` geçen satırlar
+    4. Test sonuçlarını `results/test_sonuclari.csv` dosyasına yaz. Arayüz test dönemini ancak bu dosya varsa gösterir
+    5. Başına yaz: `Yazan: Ece İrem ŞAŞ`, altına `Akış taslağı: Zümre UYKUN`
   - **Bunu bekleyen:** Zümre Z12, Dilruba D15, Zümre Z15
 - [ ] **E14** · 1 Ocak - 2 Ocak · Rapor: veri seti, ön işleme
   - **Durum:** ▶ BAŞLA
@@ -476,7 +479,7 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Yapıldı:** -
   - **Önce:** Ece E12, Dilruba D11, Ece E6, Dilruba D6, Dilruba D9, Ece E10, Zümre Z11, Zümre Z13
   - **Bitti sayılması için:** Test tablosu results/ içinde
-  - **Bunu bekleyen:** Dilruba D13
+  - **Bunu bekleyen:** Dilruba D13, Zümre Z23
 - [ ] **Z14** · 3 Ocak · 3. bölgenin yorumu: nerede ve neden hata var?
   - **Durum:** ⛔ BEKLE, önce: Dilruba D13 (hata grafikleri)
   - **Yapıldı:** -
@@ -495,6 +498,20 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Önce:** Zümre Z9, Zümre Z10
   - **Bitti sayılması için:** Bölümler ortak dosyada
   - **Bunu bekleyen:** Zümre Z17
+- [x] **Z22** · 1 Ocak · enerjiGUI.m: arayüz (isteğe bağlı bonus)
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 1 Ocak 2027 15:00, Zümre
+  - **Bitti sayılması için:** Bölge, yöntem ve hafta seçilince grafik değişiyor
+  - **Bunu bekleyen:** Zümre Z23
+- [ ] **Z23** · 3 Ocak - 4 Ocak · enerjiGUI.m'yi bütün modellerle dene ve satır satır anlat
+  - **Durum:** ⛔ BEKLE, önce: Zümre Z12 (test sonucu)
+  - **Yapıldı:** -
+  - **Önce:** Zümre Z22, Zümre Z12
+  - **Bitti sayılması için:** Sayılar sonuç tablosuyla aynı; Zümre takılmadan anlattı
+  - **Nasıl yapılacak:**
+    1. Arayüzü beş yöntem, üç bölge ve iki dönemle dene; sayılar sonuç tablosuyla aynı olmalı
+    2. Arayüz komutları derste yok. Her satırın ne yaptığını bakmadan anlatabil
+  - **Bunu bekleyen:** Zümre Z20
 - [ ] **Z17** · 4 Ocak · Rapor: özet, sınırlar, sonuç; bölümleri birleştir
   - **Durum:** ⛔ BEKLE, önce: Zümre Z16 (rapor: problem, bölme, ölçütler, referanslar, M3); Ece E15 (rapor: M2 ve sonuçlar); Dilruba D17 (rapor: tartışma)
   - **Yapıldı:** -
@@ -514,9 +531,9 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Bitti sayılması için:** 30 dakikanın altında
   - **Bunu bekleyen:** Zümre Z20
 - [ ] **Z20** · 5 Ocak · PROJE BİTTİ: rapor, kod ve sunumu istek tablosuyla karşılaştır
-  - **Durum:** ⛔ BEKLE, önce: Ece E18 (iki prova); Dilruba D20 (iki prova); Zümre Z19 (iki prova); Ece E16 (rapor okuması); Dilruba D18 (rapor okuması); Dilruba D15 (main.m denemesi); Zümre Z15 (main.m denemesi)
+  - **Durum:** ⛔ BEKLE, önce: Ece E18 (iki prova); Dilruba D20 (iki prova); Zümre Z19 (iki prova); Ece E16 (rapor okuması); Dilruba D18 (rapor okuması); Dilruba D15 (main.m denemesi); Zümre Z15 (main.m denemesi); Zümre Z23 (enerjiGUI.m'yi bütün modellerle dene ve satır satır anlat)
   - **Yapıldı:** -
-  - **Önce:** Ece E18, Dilruba D20, Zümre Z19, Ece E16, Dilruba D18, Dilruba D15, Zümre Z15
+  - **Önce:** Ece E18, Dilruba D20, Zümre Z19, Ece E16, Dilruba D18, Dilruba D15, Zümre Z15, Zümre Z23
   - **Bitti sayılması için:** Teslim paketi hazır (Plan Bölüm 1.3)
   - **Bunu bekleyen:** Ece E19, Ece E20, Ece EB3, Dilruba DB3, Zümre ZB3, Ece EB4, Dilruba DB4, Zümre ZB4
 - [ ] **Z21** · 8 Ocak · Sunum: 8 Ocak, 17:00-17:30, Ofis F-309; kapanış notunu yaz
