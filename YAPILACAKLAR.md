@@ -13,9 +13,9 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
 
 | Kişi | Biten | Şu an başlayabileceği işler |
 |---|---|---|
-| Ece | 10 / 25 | **EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
+| Ece | 11 / 25 | **E10** modelSaatlik.m ve kesifGrafik.m'yi incele<br>**E12** main.m: bütün adımları sırayla çalıştır<br>**EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
 | Dilruba | 13 / 25 | **DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)<br>**DB2** Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7) |
-| Zümre | 9 / 27 | **Z9** R1 ve R2'nin doğrulama sonuçlarını çıkar<br>**Z10** modelSaatlik.m (M3): ağırlıkları her saat için ara<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
+| Zümre | 14 / 27 | **ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
 
 ## Hazır kodlar nereden alınacak?
 
@@ -51,6 +51,7 @@ Herkes aynı düzeni kullanırsa dosyalar `main.m` içinde doğrudan birleşir. 
 | `modelProfil.m` | Dilruba | `tahmin = modelProfil(F, egitim, bolge)` |
 | `modelDegisim.m` | Ece | `[tahmin, w1, w2] = modelDegisim(F, egitim, bolge)` |
 | `modelSaatlik.m` | Zümre | `[tahmin, w1, w2] = modelSaatlik(F, egitim, bolge)` |
+| `modelKarsilastir.m` | Ece | `[sonuc, ortalama] = modelKarsilastir(S, F, egitim, satirlar, donem)` |
 | `kesifGrafik.m` | Dilruba | `kesifGrafik(F, egitim)` |
 | `hataAnalizi.m` | Dilruba | `hataAnalizi(F, egitim, satirlar, tahmin, bolge)` |
 | `kontroller.m` | Ortak | `kontroller(dosya, T, S, F, egitim, dogrulama, test)` |
@@ -131,14 +132,14 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Önce:** Zümre Z10, Dilruba D10
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Zümre Z12
-- [ ] **E11** · 2 Ocak · Karşılaştırma tablosu ve model seçimi (yalnız doğrulama)
-  - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+- [x] **E11** · 2 Ocak · Karşılaştırma tablosu ve model seçimi (yalnız doğrulama)
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 1 Ocak 2027 19:23, Ece (Claude yardımıyla)
   - **Önce:** Zümre Z9, Zümre Z10, Dilruba D8, Ece E9
   - **Bitti sayılması için:** Seçilen model ve gerekçesi yazılı
   - **Bunu bekleyen:** Ece E12
 - [ ] **E12** · 2 Ocak · main.m: bütün adımları sırayla çalıştır
-  - **Durum:** ⛔ BEKLE, önce: Ece E11 (model seçimi)
+  - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Önce:** Ece E11, Dilruba D7, Zümre Z8
   - **Bitti sayılması için:** Tek komutla hatasız çalışıyor
@@ -162,7 +163,7 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Bitti sayılması için:** Bulgu ve olası neden ayrı yazıldı
   - **Bunu bekleyen:** Ece E15, Dilruba D17
 - [ ] **E15** · 4 Ocak · Rapor: M2 ve sonuçlar; her sayıyı kodla karşılaştır
-  - **Durum:** ⛔ BEKLE, önce: Ece E13 (1. bölgenin yorumu); Dilruba D13 (hata grafikleri); Dilruba D11 (özellik katkısı)
+  - **Durum:** ⛔ BEKLE, önce: Ece E13 (1. bölgenin yorumu); Dilruba D13 (hata grafikleri)
   - **Yapıldı:** -
   - **Önce:** Ece E14, Ece E9, Ece E13, Dilruba D13, Dilruba D11
   - **Bitti sayılması için:** Bütün sayılar koddan
@@ -317,7 +318,7 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Bitti sayılması için:** Katkı tablosu hazır
   - **Bunu bekleyen:** Zümre Z12, Ece E15
 - [ ] **D13** · 3 Ocak · Test sonucunun hata grafikleri ve Pareto
-  - **Durum:** ⛔ BEKLE, önce: Dilruba D12 (hataAnalizi.m); Zümre Z12 (test sonucu); Zümre Z13 (hataAnalizi.m incelemesi)
+  - **Durum:** ⛔ BEKLE, önce: Zümre Z12 (test sonucu)
   - **Yapıldı:** -
   - **Önce:** Dilruba D12, Zümre Z12, Zümre Z13
   - **Bitti sayılması için:** Bütün grafikler results/ içinde
@@ -447,13 +448,13 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Bitti sayılması için:** Denetim hatasız geçiyor; yeri değişen satırı yakalıyor
   - **Bunu bekleyen:** Ece E12
 - [x] **Z9** · 2 Ocak · R1 ve R2'nin doğrulama sonuçlarını çıkar
-  - **Durum:** ▶ BAŞLA
+  - **Durum:** ✅ BİTTİ
   - **Yapıldı:** 1 Ocak 2027 16:16, Zümre (Claude yardımıyla)
   - **Önce:** Zümre Z3, Zümre Z6, Zümre Z7
   - **Bitti sayılması için:** Üç bölgenin doğrulama RMSE'si yukarıdaki RMSE tablosuyla aynı
   - **Bunu bekleyen:** Ece E11, Zümre Z16
 - [x] **Z10** · 2 Ocak · modelSaatlik.m (M3): ağırlıkları her saat için ara
-  - **Durum:** ▶ BAŞLA
+  - **Durum:** ✅ BİTTİ
   - **Yapıldı:** 1 Ocak 2027 16:16, Zümre (Claude yardımıyla)
   - **Önce:** Ece E9
   - **Bitti sayılması için:** Üç bölgenin doğrulama RMSE'si yukarıdaki RMSE tablosuyla aynı
@@ -463,19 +464,19 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
     3. İlk satır: `function [tahmin, w1, w2] = modelSaatlik(F, egitim, bolge)`
   - **Bunu bekleyen:** Ece E10, Ece E11, Zümre Z16
 - [x] **Z11** · 2 Ocak · modelProfil.m'yi incele
-  - **Durum:** ▶ BAŞLA
+  - **Durum:** ✅ BİTTİ
   - **Yapıldı:** 1 Ocak 2027 17:17, Zümre (Claude yardımıyla)
   - **Önce:** Dilruba D8
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Zümre Z12
 - [x] **Z13** · 2 Ocak · hataAnalizi.m'yi incele
-  - **Durum:** ▶ BAŞLA
+  - **Durum:** ✅ BİTTİ
   - **Yapıldı:** 1 Ocak 2027 17:17, Zümre (Claude yardımıyla)
   - **Önce:** Dilruba D12
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Zümre Z12, Dilruba D13
 - [ ] **Z12** · 3 Ocak · Seçilen modeli test verisinde BİR KEZ çalıştır
-  - **Durum:** ⛔ BEKLE, önce: Ece E12 (main.m); Ece E10 (modelSaatlik.m ve kesifGrafik.m incelemesi); Zümre Z11 (modelProfil.m incelemesi); Zümre Z13 (hataAnalizi.m incelemesi)
+  - **Durum:** ⛔ BEKLE, önce: Ece E12 (main.m); Ece E10 (modelSaatlik.m ve kesifGrafik.m incelemesi)
   - **Yapıldı:** -
   - **Önce:** Ece E12, Dilruba D11, Ece E6, Dilruba D6, Dilruba D9, Ece E10, Zümre Z11, Zümre Z13
   - **Bitti sayılması için:** Test tablosu results/ içinde
@@ -493,7 +494,7 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Bitti sayılması için:** Aynı sonuçlar çıktı
   - **Bunu bekleyen:** Zümre Z20
 - [x] **Z16** · 2 Ocak - 3 Ocak · Rapor: problem, bölme, ölçütler, referanslar, M3
-  - **Durum:** ⛔ BEKLE, önce: Zümre Z9 (R1 ve R2 sonuçları); Zümre Z10 (modelSaatlik.m)
+  - **Durum:** ✅ BİTTİ
   - **Yapıldı:** 1 Ocak 2027 17:17, Zümre (Claude yardımıyla)
   - **Önce:** Zümre Z9, Zümre Z10
   - **Bitti sayılması için:** Bölümler `rapor/` klasöründe
@@ -517,7 +518,7 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
     2. Arayüz komutları derste yok. Her satırın ne yaptığını bakmadan anlatabil
   - **Bunu bekleyen:** Zümre Z20
 - [ ] **Z17** · 4 Ocak · Rapor: özet, sınırlar, sonuç; bölümleri birleştir
-  - **Durum:** ⛔ BEKLE, önce: Zümre Z16 (rapor: problem, bölme, ölçütler, referanslar, M3); Ece E15 (rapor: M2 ve sonuçlar); Dilruba D17 (rapor: tartışma)
+  - **Durum:** ⛔ BEKLE, önce: Ece E15 (rapor: M2 ve sonuçlar); Dilruba D17 (rapor: tartışma)
   - **Yapıldı:** -
   - **Önce:** Zümre Z16, Ece E15, Dilruba D17
   - **Bitti sayılması için:** Tek rapor dosyası
