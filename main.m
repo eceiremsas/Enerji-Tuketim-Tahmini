@@ -2,9 +2,9 @@
 %   Bütün projeyi baştan sona çalıştırır. MATLAB'da proje klasöründeyken
 %   komut penceresine main yazın. Tablo ve grafikler results/ klasörüne yazılır.
 %
-%   TEST KURALI: Test verisi model seçildikten sonra bir kez ölçülür. Bu yüzden
-%   aşağıdaki testCalistir 0'dır ve test bölümü atlanır. Testi yapacak kişi
-%   (Zümre, Z12) 1 yapıp çalıştırır. Sonuca bakıp model veya ağırlık değiştirilmez.
+%   TEST KURALI: Test verisi model seçildikten sonra bir kez ölçülür. Model
+%   seçilene kadar testCalistir 0'dı, test bölümü atlandı. Testi Zümre (Z12)
+%   1 yapıp çalıştırdı. Sonuca bakıp model veya ağırlık değiştirilmez.
 %
 %   Yazan: Ece İrem ŞAŞ
 %   Akış taslağı: Zümre UYKUN
@@ -26,7 +26,7 @@
 
 clear; close all; clc;
 
-testCalistir = 0;               % 0: test atlanır, 1: test ölçülür (yalnız Z12)
+testCalistir = 1;               % 0: test atlanır, 1: test ölçülür (yalnız Z12)
 
 if exist('results', 'dir') ~= 7
     mkdir('results');
