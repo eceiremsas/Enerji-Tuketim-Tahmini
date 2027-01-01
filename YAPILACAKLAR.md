@@ -13,9 +13,9 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
 
 | Kişi | Biten | Şu an başlayabileceği işler |
 |---|---|---|
-| Ece | 7 / 25 | **E14** Rapor: veri seti, ön işleme<br>**EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
-| Dilruba | 6 / 25 | **DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)<br>**DB2** Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7) |
-| Zümre | 4 / 25 | **Z3** performansHesapla.m: MAE, RMSE, MAPE, R²<br>**Z7** veriBol.m: zaman sırasıyla böl<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
+| Ece | 8 / 25 | **E9** modelDegisim.m (M2): iki ağırlığı döngüyle ara<br>**E14** Rapor: veri seti, ön işleme<br>**EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
+| Dilruba | 6 / 25 | **D8** modelProfil.m (M1): gün türü ve saat ortalaması<br>**D10** kesifGrafik.m: eğitim verisinin grafikleri<br>**D6** veriBol.m'yi incele<br>**DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31) |
+| Zümre | 8 / 25 | **Z9** R1 ve R2'nin doğrulama sonuçlarını çıkar<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
 
 ## Hazır kodlar nereden alınacak?
 
@@ -112,7 +112,7 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Zümre Z7
 - [ ] **E9** · 1 Ocak · modelDegisim.m (M2): iki ağırlığı döngüyle ara
-  - **Durum:** ⛔ BEKLE, önce: Zümre Z3 (performansHesapla.m); Zümre Z7 (veriBol.m)
+  - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Önce:** Zümre Z3, Zümre Z7
   - **Bitti sayılması için:** Üç bölgenin doğrulama RMSE'si yukarıdaki RMSE tablosuyla aynı
@@ -121,9 +121,9 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
     2. Bu depoya `modelDegisim.m` adıyla, `ozellik/model-m2` dalına ekle
     3. İlk satır: `function [tahmin, w1, w2] = modelDegisim(F, egitim, bolge)`
   - **Bunu bekleyen:** Zümre Z10, Dilruba D9, Ece E11, Dilruba D11, Ece E15
-- [ ] **E6** · 1 Ocak - 2 Ocak · performansHesapla.m ve referansTahmin.m'yi incele
-  - **Durum:** ⛔ BEKLE, önce: Zümre Z3 (performansHesapla.m); Zümre Z6 (referansTahmin.m)
-  - **Yapıldı:** -
+- [x] **E6** · 1 Ocak - 2 Ocak · performansHesapla.m ve referansTahmin.m'yi incele
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 1 Ocak 2027 15:09, Ece (Claude yardımıyla)
   - **Önce:** Zümre Z3, Zümre Z6
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Zümre Z12
@@ -140,7 +140,7 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Bitti sayılması için:** Seçilen model ve gerekçesi yazılı
   - **Bunu bekleyen:** Ece E12
 - [ ] **E12** · 2 Ocak · main.m: bütün adımları sırayla çalıştır
-  - **Durum:** ⛔ BEKLE, önce: Ece E11 (model seçimi); Zümre Z8 (kontroller.m)
+  - **Durum:** ⛔ BEKLE, önce: Ece E11 (model seçimi)
   - **Yapıldı:** -
   - **Önce:** Ece E11, Dilruba D7, Zümre Z8
   - **Bitti sayılması için:** Tek komutla hatasız çalışıyor
@@ -262,7 +262,7 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Bitti sayılması için:** Denetim hatasız geçiyor
   - **Bunu bekleyen:** Ece E12
 - [ ] **D8** · 1 Ocak · modelProfil.m (M1): gün türü ve saat ortalaması
-  - **Durum:** ⛔ BEKLE, önce: Zümre Z3 (performansHesapla.m); Zümre Z7 (veriBol.m)
+  - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Önce:** Zümre Z3, Zümre Z7
   - **Bitti sayılması için:** Üç bölgenin doğrulama RMSE'si yukarıdaki RMSE tablosuyla aynı
@@ -274,7 +274,7 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
     5. Başına yaz: `Yazan: Zümre UYKUN, uyarlayan: Dilruba TAN`
   - **Bunu bekleyen:** Zümre Z11, Dilruba D12, Ece E11, Dilruba D16
 - [ ] **D10** · 1 Ocak - 2 Ocak · kesifGrafik.m: eğitim verisinin grafikleri
-  - **Durum:** ⛔ BEKLE, önce: Zümre Z7 (veriBol.m)
+  - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Önce:** Zümre Z7
   - **Bitti sayılması için:** Başlık, eksen adları ve ızgara tam
@@ -286,7 +286,7 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
     5. Başına yaz: `Yazan: Zümre UYKUN, uyarlayan: Dilruba TAN`
   - **Bunu bekleyen:** Ece E10, Dilruba D16
 - [ ] **D6** · 1 Ocak - 2 Ocak · veriBol.m'yi incele
-  - **Durum:** ⛔ BEKLE, önce: Zümre Z7 (veriBol.m)
+  - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Önce:** Zümre Z7
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
@@ -298,7 +298,7 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Zümre Z12
 - [ ] **D12** · 2 Ocak · hataAnalizi.m: saat, gün, bölge, düzey, en kötü 10
-  - **Durum:** ⛔ BEKLE, önce: Zümre Z3 (performansHesapla.m); Zümre Z7 (veriBol.m); Dilruba D8 (modelProfil.m)
+  - **Durum:** ⛔ BEKLE, önce: Dilruba D8 (modelProfil.m)
   - **Yapıldı:** -
   - **Önce:** Zümre Z3, Zümre Z7, Dilruba D8
   - **Bitti sayılması için:** Doğrulama verisinde çalışıyor
@@ -420,54 +420,31 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Dilruba D5, Ece E7
 - [x] **Z3** · 1 Ocak · performansHesapla.m: MAE, RMSE, MAPE, R²
-  - **Durum:** ▶ BAŞLA
+  - **Durum:** ✅ BİTTİ
   - **Yapıldı:** 1 Ocak 2027 15:01, Zümre (Claude yardımıyla)
   - **Önce:** Zümre Z2, Ece E2, Dilruba D1, Zümre Z1
   - **Bitti sayılması için:** [100 120 140] ve [110 120 130] için 6,667 / 8,165 / 5,714 / 0,750
-  - **Nasıl yapılacak:**
-    1. Zümre'nin deposundaki [`performansHesapla.m`](https://github.com/zumre-uykun/enerji-tuketimi-tahmini/blob/5a71078/performansHesapla.m) dosyasını al
-    2. Bu depoya `performansHesapla.m` adıyla, `ozellik/olcut-ve-referans` dalına ekle
-    3. İlk satır: `function [MAE, RMSE, MAPE, R2] = performansHesapla(gercek, tahmin)`
-    4. Hesaplar aynen kalsın. Baştaki açıklamada abs için slayt sayfasını Görüntü İşleme s.17 yap
-    5. Başına yaz: `Yazan: Zümre UYKUN`
   - **Bunu bekleyen:** Zümre Z6, Ece E9, Dilruba D8, Ece E6, Zümre Z9, Dilruba D12
 - [x] **Z6** · 1 Ocak · referansTahmin.m: R1 ve R2
-  - **Durum:** ⛔ BEKLE, önce: Zümre Z3 (performansHesapla.m)
+  - **Durum:** ✅ BİTTİ
   - **Yapıldı:** 1 Ocak 2027 15:01, Zümre (Claude yardımıyla)
   - **Önce:** Zümre Z3
   - **Bitti sayılması için:** 8.567 satırlık iki tahmin sütunu üretiyor
-  - **Nasıl yapılacak:**
-    1. Zümre'nin deposundaki [`referansTahmin.m`](https://github.com/zumre-uykun/enerji-tuketimi-tahmini/blob/5a71078/referansTahmin.m) dosyasını al
-    2. Bu depoya `referansTahmin.m` adıyla, `ozellik/olcut-ve-referans` dalına ekle
-    3. İlk satır: `function [R1, R2] = referansTahmin(S, F, bolge)`
-    4. Değiştir: R1, `F` tablosunun `13+bolge` numaralı sütunu. R2, `S` tablosunun `7+bolge` numaralı sütununda hedef saatten 24 satır önceki değer. Hedef saatin `S` içindeki satırı `F.saatNo + 1`
-    5. Başına yaz: `Yazan: Zümre UYKUN`
   - **Bunu bekleyen:** Ece E6, Zümre Z9
 - [x] **Z7** · 1 Ocak · veriBol.m: zaman sırasıyla böl
-  - **Durum:** ▶ BAŞLA
+  - **Durum:** ✅ BİTTİ
   - **Yapıldı:** 1 Ocak 2027 15:01, Zümre (Claude yardımıyla)
   - **Önce:** Dilruba D5, Ece E8
   - **Bitti sayılması için:** 5.996 / 1.285 / 1.286 satır
-  - **Nasıl yapılacak:**
-    1. Zümre'nin deposundaki [`veriBol.m`](https://github.com/zumre-uykun/enerji-tuketimi-tahmini/blob/5a71078/veriBol.m) dosyasını al
-    2. Bu depoya `veriBol.m` adıyla, `ozellik/veri-bolme` dalına ekle
-    3. İlk satır: `function [egitim, dogrulama, test] = veriBol(F)`
-    4. Kalsın: %70 ve %85 sınırları. Çıkar: ölçekleme ve `B.` ile başlayan her şey. Satır sayısını `height(F)` ile al
-    5. Başına yaz: `Yazan: Zümre UYKUN`
   - **Bunu bekleyen:** Zümre Z8, Ece E9, Dilruba D8, Dilruba D10, Dilruba D6, Zümre Z9, Dilruba D12
 - [x] **Z8** · 1 Ocak · kontroller.m: 4. denetim (bölmelerin tarih ve satır sırası)
-  - **Durum:** ⛔ BEKLE, önce: Zümre Z7 (veriBol.m)
+  - **Durum:** ✅ BİTTİ
   - **Yapıldı:** 1 Ocak 2027 15:01, Zümre (Claude yardımıyla)
   - **Önce:** Ece E7, Zümre Z7
   - **Bitti sayılması için:** Denetim hatasız geçiyor; yeri değişen satırı yakalıyor
-  - **Nasıl yapılacak:**
-    1. Zümre'nin deposundaki [`kontroller.m`](https://github.com/zumre-uykun/enerji-tuketimi-tahmini/blob/5a71078/kontroller.m) dosyasını al ve yalnızca 4. denetim bölümünü kopyala
-    2. Bu depodaki `kontroller.m` dosyasının sonuna, `ozellik/ana-program` dalında ekle. Dosyanın tamamını değiştirme, ilk üç denetim kalsın
-    3. İlk satır: `function kontroller(dosya, T, S, F, egitim, dogrulama, test)`
-    4. Değiştir: `O.SaatNo` yerine `F.saatNo`; `B.egitim`, `B.dogrulama`, `B.test` yerine `egitim`, `dogrulama`, `test`. Ayrıca `F.saatNo` her satırda tam 1 artıyor mu, onu da denetle
   - **Bunu bekleyen:** Ece E12
 - [ ] **Z9** · 2 Ocak · R1 ve R2'nin doğrulama sonuçlarını çıkar
-  - **Durum:** ⛔ BEKLE, önce: Zümre Z3 (performansHesapla.m); Zümre Z6 (referansTahmin.m); Zümre Z7 (veriBol.m)
+  - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Önce:** Zümre Z3, Zümre Z6, Zümre Z7
   - **Bitti sayılması için:** Üç bölgenin doğrulama RMSE'si yukarıdaki RMSE tablosuyla aynı
@@ -495,7 +472,7 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Zümre Z12, Dilruba D13
 - [ ] **Z12** · 3 Ocak · Seçilen modeli test verisinde BİR KEZ çalıştır
-  - **Durum:** ⛔ BEKLE, önce: Ece E12 (main.m); Dilruba D11 (özellik katkısı); Ece E6 (performansHesapla.m ve referansTahmin.m incelemesi); Dilruba D6 (veriBol.m incelemesi); Dilruba D9 (modelDegisim.m incelemesi); Ece E10 (modelSaatlik.m ve kesifGrafik.m incelemesi); Zümre Z11 (modelProfil.m incelemesi); Zümre Z13 (hataAnalizi.m incelemesi)
+  - **Durum:** ⛔ BEKLE, önce: Ece E12 (main.m); Dilruba D11 (özellik katkısı); Dilruba D6 (veriBol.m incelemesi); Dilruba D9 (modelDegisim.m incelemesi); Ece E10 (modelSaatlik.m ve kesifGrafik.m incelemesi); Zümre Z11 (modelProfil.m incelemesi); Zümre Z13 (hataAnalizi.m incelemesi)
   - **Yapıldı:** -
   - **Önce:** Ece E12, Dilruba D11, Ece E6, Dilruba D6, Dilruba D9, Ece E10, Zümre Z11, Zümre Z13
   - **Bitti sayılması için:** Test tablosu results/ içinde
