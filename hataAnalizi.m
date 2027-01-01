@@ -124,7 +124,7 @@ figure;
 subplot(2, 2, 1);
 h = 1:168;                          % bir hafta = 7 x 24 saat
 plot(h, gercek(h)/1000, 'b-', h, tahmin(h)/1000, 'r--', 'LineWidth', 1.5);
-axis([1 168 0 1.6*max(gercek(h))/1000]);    % üstte açıklama kutusuna yer kalsın
+axis([1 168 0 2*max(gercek(h))/1000]);    % üstte açıklama kutusuna yer kalsın
 grid on;
 xlabel('İlk hafta (saat)');
 ylabel('Tüketim (bin kW)');
