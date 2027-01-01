@@ -44,11 +44,11 @@ function hataAnalizi(F, egitim, satirlar, tahmin, bolge)
 %   plot, legend, title,     Graphss s.9
 %   xlabel, ylabel, grid     Graphss s.9
 %   LineWidth                Graphss s.11
-%   gca ile eksen ayarı      Graphss s.14
+%   axis                     Graphss s.33
 %   subplot                  Graphss s.16
-%   histogram, bar           MATLAB Graphics Ders Notları s.3, s.6
-%   Tek istisna theme: slaytlarda yoktur. MATLAB koyu temadaysa kaydedilen
-%   grafik okunmaz; enerjiGUI.m'deki gibi yalnızca açık tema için kullanılır.
+%   histogram, bar           Graphss s.26, s.27
+%
+%   MATLAB koyu temadaysa grafikler de koyu kaydedilir; rapor için açık tema seçin.
 
 if exist('results', 'dir') ~= 7
     mkdir('results');
@@ -115,23 +115,26 @@ for i = 1:24
     pay(i) = 100 * sum(P.hata(1:i)) / sum(P.hata);
 end
 saatSayisi = sum(pay < 80) + 1;     % hatanın %80'ine ulaşan saat sayısı
+fprintf('  Hatanın %%80''i %d saatten geliyor. En hatalı 5 saat:\n', saatSayisi);
+disp(P(1:5, :));
 
 % 6) GRAFİKLER
-figure('Color', 'w', 'Position', [100 100 1200 700]);
+figure;
 
 subplot(2, 2, 1);
 h = 1:168;                          % bir hafta = 7 x 24 saat
-plot(h, gercek(h)/1000, 'k-', h, tahmin(h)/1000, 'b--', 'LineWidth', 1.5);
+plot(h, gercek(h)/1000, 'b-', h, tahmin(h)/1000, 'r--', 'LineWidth', 1.5);
+axis([1 168 0 1.6*max(gercek(h))/1000]);    % üstte açıklama kutusuna yer kalsın
 grid on;
-xlabel('Dönemin ilk haftası (saat)');
+xlabel('İlk hafta (saat)');
 ylabel('Tüketim (bin kW)');
 title(sprintf('Bölge %d: gerçek ve tahmin', bolge));
-legend('Gerçek', 'Tahmin', 'Location', 'southeast');
+legend('Gerçek', 'Tahmin');
 
 subplot(2, 2, 2);
 histogram(hata, 40);
 grid on;
-xlabel('Hata = gerçek - tahmin (kW)');
+xlabel('Gerçek - tahmin (kW)');
 ylabel('Saat sayısı');
 title('Hataların dağılımı');
 
@@ -140,25 +143,15 @@ bar(0:23, saatHata);
 grid on;
 xlabel('Saat');
 ylabel('Ortalama hata (kW)');
-title('Hangi saatte daha çok yanılıyor?');
+title('Saate göre hata');
 
 subplot(2, 2, 4);
 plot(1:24, pay, 'b-o', [1 24], [80 80], 'r--', 'LineWidth', 1.5);
 grid on;
-set(gca, 'XTick', 1:24, 'XTickLabel', P.saat);
-xlabel('Saat (hatası büyükten küçüğe)');
-ylabel('Toplam hatadaki pay (%)');
-title(sprintf('Pareto: hatanın %%80''i %d saatten geliyor', saatSayisi));
+axis([1 24 0 100]);
+xlabel('En hatalı kaç saat');
+ylabel('Hatadaki pay (%)');
+title(sprintf('Pareto: %%80''i %d saatten', saatSayisi));
 
-acikTema(gcf);
-exportgraphics(gcf, fullfile('results', sprintf('hata_bolge%d.png', bolge)));
-end
-
-function acikTema(f)
-% MATLAB koyu temadaysa grafiği açık temaya çevirir.
-try
-    theme(f, 'light');
-catch
-    % R2025a'dan eski sürümlerde theme komutu yok, sorun değil.
-end
+exportgraphics(gcf, fullfile('results', sprintf('hata_bolge%d.png', bolge)), 'Resolution', 300);
 end
