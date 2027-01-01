@@ -33,6 +33,8 @@ function kesifGrafik(F, egitim)
 %   LineWidth                Graphss s.11
 %   gca ile eksen ayarı      Graphss s.14
 %   bar                      MATLAB Graphics Ders Notları s.6
+%   Tek istisna theme: slaytlarda yoktur. MATLAB koyu temadaysa kaydedilen
+%   grafik okunmaz; enerjiGUI.m'deki gibi yalnızca açık tema için kullanılır.
 
 if exist('results', 'dir') ~= 7
     mkdir('results');
@@ -76,6 +78,7 @@ for b = 1:3
     ylabel('Ortalama tüketim (bin kW)');
     title(sprintf('Bölge %d: haftanın günleri', b));
 end
+acikTema(gcf);
 exportgraphics(gcf, fullfile('results', 'kesif_saat_ve_gun.png'));
 
 % 2) SICAKLIK: her nokta bir saattir.
@@ -88,5 +91,15 @@ for b = 1:3
     ylabel('Tüketim (bin kW)');
     title(sprintf('Bölge %d: sıcaklık ve tüketim', b));
 end
+acikTema(gcf);
 exportgraphics(gcf, fullfile('results', 'kesif_sicaklik.png'));
+end
+
+function acikTema(f)
+% MATLAB koyu temadaysa grafiği açık temaya çevirir.
+try
+    theme(f, 'light');
+catch
+    % R2025a'dan eski sürümlerde theme komutu yok, sorun değil.
+end
 end
