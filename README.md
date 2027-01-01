@@ -2,7 +2,7 @@
 
 Fas'ın Tetouan şehrinin üç bölgesi için saatlik elektrik tüketimini MATLAB ile tahmin eden CEN319 dersi final projesi.
 
-**Durum:** Veri okuma, ön işleme, özellikler, veri bölme, hata ölçütleri, referans tahminler ve dört denetim hazır. Sırada modeller (`modelProfil.m`, `modelDegisim.m`) var. Güncel işler: [YAPILACAKLAR.md](YAPILACAKLAR.md)
+**Durum:** Veri okuma, ön işleme, özellikler, veri bölme, hata ölçütleri, referans tahminler, dört denetim ve M2 modeli (`modelDegisim.m`) hazır. Sırada M1 (`modelProfil.m`) ve M3 (`modelSaatlik.m`) var. Güncel işler: [YAPILACAKLAR.md](YAPILACAKLAR.md)
 
 ## Amaç
 
