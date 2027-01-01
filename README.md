@@ -57,6 +57,7 @@ data/raw/            UCI'den inen özgün CSV
 YAPILACAKLAR.md      kim, neyi, ne zaman yapacak
 *.m                  MATLAB kodları (yazılıyor)
 results/             koddan üretilen tablo ve grafikler
+rapor/               rapor bölümleri (Word)
 ```
 
 ## Kurulum
@@ -98,7 +99,7 @@ Her dal tek bir iş paketidir ve güncel `main` dalından açılır. Bir dal, o 
 | `ozellik/ana-program` | `main.m`, `kontroller.m` | Ece, ortak |
 | `belge/readme` | `README.md`, `Proje_Plani.pdf` | Ortak |
 | `belge/yapilacaklar` | `YAPILACAKLAR.md` | Ortak |
-| `belge/rapor` | Rapor | Ortak |
+| `belge/rapor` | `rapor/`, her üyenin bölümü ayrı dosya | Ortak |
 | `belge/sunum` | Sunum | Ortak |
 
 ## Kaynaklar
