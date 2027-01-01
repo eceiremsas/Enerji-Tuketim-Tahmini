@@ -11,7 +11,7 @@
 %
 %   Ders notu dayanakları (sayfa = PDF sayfa sırası):
 %   clear, close all, clc    Görüntü İşleme s.49
-%   fonksiyon dosyalarını    Fonksiyonlaar s.9
+%   fonksiyon dosyalarını    Fonksiyonlar s.9
 %   aynı klasörden çağırma
 %   exist                    MATLAB_Files s.7
 %   fullfile, mkdir          MATLAB_Files s.8
