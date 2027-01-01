@@ -462,15 +462,15 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
     2. Bu depoya `modelSaatlik.m` adıyla, `ozellik/model-m3` dalına ekle
     3. İlk satır: `function [tahmin, w1, w2] = modelSaatlik(F, egitim, bolge)`
   - **Bunu bekleyen:** Ece E10, Ece E11, Zümre Z16
-- [ ] **Z11** · 2 Ocak · modelProfil.m'yi incele
+- [x] **Z11** · 2 Ocak · modelProfil.m'yi incele
   - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+  - **Yapıldı:** 1 Ocak 2027 17:17, Zümre (Claude yardımıyla)
   - **Önce:** Dilruba D8
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Zümre Z12
-- [ ] **Z13** · 2 Ocak · hataAnalizi.m'yi incele
+- [x] **Z13** · 2 Ocak · hataAnalizi.m'yi incele
   - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+  - **Yapıldı:** 1 Ocak 2027 17:17, Zümre (Claude yardımıyla)
   - **Önce:** Dilruba D12
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Zümre Z12, Dilruba D13
@@ -492,9 +492,9 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Önce:** Ece E12
   - **Bitti sayılması için:** Aynı sonuçlar çıktı
   - **Bunu bekleyen:** Zümre Z20
-- [ ] **Z16** · 2 Ocak - 3 Ocak · Rapor: problem, bölme, ölçütler, referanslar, M3
+- [x] **Z16** · 2 Ocak - 3 Ocak · Rapor: problem, bölme, ölçütler, referanslar, M3
   - **Durum:** ⛔ BEKLE, önce: Zümre Z9 (R1 ve R2 sonuçları); Zümre Z10 (modelSaatlik.m)
-  - **Yapıldı:** -
+  - **Yapıldı:** 1 Ocak 2027 17:17, Zümre (Claude yardımıyla)
   - **Önce:** Zümre Z9, Zümre Z10
   - **Bitti sayılması için:** Bölümler `rapor/` klasöründe
   - **Nasıl yapılacak:**
