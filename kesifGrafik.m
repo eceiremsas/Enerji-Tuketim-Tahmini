@@ -30,6 +30,8 @@ function kesifGrafik(F, egitim)
 %   plot, legend, title,     Graphss s.9
 %   xlabel, ylabel, grid     Graphss s.9
 %   subplot, scatter         Graphss s.16, s.18
+%   LineWidth                Graphss s.11
+%   gca ile eksen ayarı      Graphss s.14
 %   bar                      MATLAB Graphics Ders Notları s.6
 
 if exist('results', 'dir') ~= 7
