@@ -13,7 +13,7 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
 
 | Kişi | Biten | Şu an başlayabileceği işler |
 |---|---|---|
-| Ece | 9 / 25 | **E14** Rapor: veri seti, ön işleme<br>**EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
+| Ece | 10 / 25 | **EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
 | Dilruba | 6 / 25 | **D8** modelProfil.m (M1): gün türü ve saat ortalaması<br>**D10** kesifGrafik.m: eğitim verisinin grafikleri<br>**D6** veriBol.m'yi incele<br>**D9** modelDegisim.m'yi incele |
 | Zümre | 9 / 27 | **Z9** R1 ve R2'nin doğrulama sonuçlarını çıkar<br>**Z10** modelSaatlik.m (M3): ağırlıkları her saat için ara<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
 
@@ -149,11 +149,11 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
     4. Test sonuçlarını `results/test_sonuclari.csv` dosyasına yaz. Arayüz test dönemini ancak bu dosya varsa gösterir
     5. Başına yaz: `Yazan: Ece İrem ŞAŞ`, altına `Akış taslağı: Zümre UYKUN`
   - **Bunu bekleyen:** Zümre Z12, Dilruba D15, Zümre Z15
-- [ ] **E14** · 1 Ocak - 2 Ocak · Rapor: veri seti, ön işleme
-  - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+- [x] **E14** · 1 Ocak - 2 Ocak · Rapor: veri seti, ön işleme
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 1 Ocak 2027 15:31, Ece (Claude yardımıyla)
   - **Önce:** Ece E5
-  - **Bitti sayılması için:** Bölümler ortak dosyada
+  - **Bitti sayılması için:** Bölümler `rapor/` klasöründe
   - **Bunu bekleyen:** Ece E15
 - [ ] **E13** · 3 Ocak · 1. bölgenin yorumu: nerede ve neden hata var?
   - **Durum:** ⛔ BEKLE, önce: Dilruba D13 (hata grafikleri)
@@ -162,7 +162,7 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Bitti sayılması için:** Bulgu ve olası neden ayrı yazıldı
   - **Bunu bekleyen:** Ece E15, Dilruba D17
 - [ ] **E15** · 4 Ocak · Rapor: M2 ve sonuçlar; her sayıyı kodla karşılaştır
-  - **Durum:** ⛔ BEKLE, önce: Ece E14 (rapor: veri seti, ön işleme); Ece E13 (1. bölgenin yorumu); Dilruba D13 (hata grafikleri); Dilruba D11 (özellik katkısı)
+  - **Durum:** ⛔ BEKLE, önce: Ece E13 (1. bölgenin yorumu); Dilruba D13 (hata grafikleri); Dilruba D11 (özellik katkısı)
   - **Yapıldı:** -
   - **Önce:** Ece E14, Ece E9, Ece E13, Dilruba D13, Dilruba D11
   - **Bitti sayılması için:** Bütün sayılar koddan
@@ -338,7 +338,11 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Durum:** ⛔ BEKLE, önce: Dilruba D8 (modelProfil.m); Dilruba D10 (kesifGrafik.m)
   - **Yapıldı:** -
   - **Önce:** Dilruba D8, Dilruba D10
-  - **Bitti sayılması için:** Bölümler ortak dosyada
+  - **Bitti sayılması için:** Bölümler `rapor/` klasöründe
+  - **Nasıl yapılacak:**
+    1. Biçim örneği: `rapor/Bolum3-4_Veri_ve_On_Isleme.docx`. Bu dosyanın kopyasını al, içini kendi bölümünle değiştir
+    2. Kendi bölümünü ayrı Word dosyası olarak `rapor/` klasörüne, `belge/rapor` dalına ekle. Ortak dosyada aynı anda çalışılırsa Word dosyaları birleştirilemez
+    3. Her sayı koddan gelsin; kanıtı olmayan açıklamaya "olası neden" yaz
   - **Bunu bekleyen:** Dilruba D17
 - [ ] **D17** · 4 Ocak · Rapor: tartışma (neden, nerede başarılı, nerede hatalı)
   - **Durum:** ⛔ BEKLE, önce: Dilruba D16 (rapor: keşif, özellikler, M1); Ece E13 (1. bölgenin yorumu); Dilruba D14 (2. bölgenin yorumu); Zümre Z14 (3. bölgenin yorumu)
@@ -492,7 +496,11 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Durum:** ⛔ BEKLE, önce: Zümre Z9 (R1 ve R2 sonuçları); Zümre Z10 (modelSaatlik.m)
   - **Yapıldı:** -
   - **Önce:** Zümre Z9, Zümre Z10
-  - **Bitti sayılması için:** Bölümler ortak dosyada
+  - **Bitti sayılması için:** Bölümler `rapor/` klasöründe
+  - **Nasıl yapılacak:**
+    1. Biçim örneği: `rapor/Bolum3-4_Veri_ve_On_Isleme.docx`. Bu dosyanın kopyasını al, içini kendi bölümünle değiştir
+    2. Kendi bölümünü ayrı Word dosyası olarak `rapor/` klasörüne, `belge/rapor` dalına ekle. Ortak dosyada aynı anda çalışılırsa Word dosyaları birleştirilemez
+    3. Her sayı koddan gelsin; kanıtı olmayan açıklamaya "olası neden" yaz
   - **Bunu bekleyen:** Zümre Z17
 - [x] **Z22** · 1 Ocak · enerjiGUI.m: arayüz (isteğe bağlı bonus)
   - **Durum:** ✅ BİTTİ
@@ -513,6 +521,9 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Yapıldı:** -
   - **Önce:** Zümre Z16, Ece E15, Dilruba D17
   - **Bitti sayılması için:** Tek rapor dosyası
+  - **Nasıl yapılacak:**
+    1. `rapor/` klasöründeki bölümleri plandaki sırayla (Bölüm 13) tek Word dosyasında topla
+    2. Kaynak numaralarını baştan sona yeniden sırala, kaynakları ve kod eklerini en sona al
   - **Bunu bekleyen:** Ece E16, Dilruba D18, Zümre Z18
 - [ ] **Z18** · 5 Ocak · Slaytlar: problem, bölme, ölçütler, M3; slaytları birleştir
   - **Durum:** ⛔ BEKLE, önce: Zümre Z17 (rapor: özet, sınırlar, sonuç)
