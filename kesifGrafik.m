@@ -32,6 +32,7 @@ function kesifGrafik(F, egitim)
 %   plot, legend, title,     Graphss s.9
 %   xlabel, ylabel, grid     Graphss s.9
 %   subplot, scatter         Graphss s.16, s.18
+%   nokta işareti '.'        Graphss s.8
 %   LineWidth                Graphss s.11
 %   axis                     Graphss s.33
 %   max                      Matlab_Giris s.66
@@ -66,9 +67,9 @@ for b = 1:3
     figure;
 
     % 2) GÜNÜN SAATLERİ: üstte açıklama kutusuna yer kalsın diye eksen uzatılır.
-    subplot(2, 2, 1);
+    subplot(2, 1, 1);
     plot(0:23, ici, 'b-', 0:23, sonu, 'r--', 'LineWidth', 2);
-    axis([0 23 0 1.6*max(ici)]);
+    axis([0 23 0 1.8*max(ici)]);
     grid on;
     xlabel('Saat');
     ylabel('Ortalama (bin kW)');
@@ -76,7 +77,7 @@ for b = 1:3
     legend('Hafta içi', 'Hafta sonu');
 
     % 3) HAFTANIN GÜNLERİ
-    subplot(2, 2, 2);
+    subplot(2, 2, 3);
     bar(gunler, gunluk);
     grid on;
     xlabel('Gün');
@@ -84,8 +85,8 @@ for b = 1:3
     title(sprintf('Bölge %d: haftanın günleri', b));
 
     % 4) SICAKLIK: her nokta bir saattir.
-    subplot(2, 2, 3);
-    scatter(E.sicaklik, y);
+    subplot(2, 2, 4);
+    scatter(E.sicaklik, y, '.');
     grid on;
     xlabel('Sıcaklık (°C)');
     ylabel('Tüketim (bin kW)');
