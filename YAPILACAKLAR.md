@@ -14,7 +14,7 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
 | Kişi | Biten | Şu an başlayabileceği işler |
 |---|---|---|
 | Ece | 10 / 25 | **EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
-| Dilruba | 10 / 25 | **D6** veriBol.m'yi incele<br>**D9** modelDegisim.m'yi incele<br>**D16** Rapor: keşif, özellikler, M1 |
+| Dilruba | 11 / 25 | **D6** veriBol.m'yi incele<br>**D9** modelDegisim.m'yi incele |
 | Zümre | 9 / 27 | **Z9** R1 ve R2'nin doğrulama sonuçlarını çıkar<br>**Z10** modelSaatlik.m (M3): ağırlıkları her saat için ara<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
 
 ## Hazır kodlar nereden alınacak?
@@ -334,9 +334,9 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Önce:** Ece E12
   - **Bitti sayılması için:** Aynı sonuçlar çıktı
   - **Bunu bekleyen:** Zümre Z20
-- [ ] **D16** · 2 Ocak - 3 Ocak · Rapor: keşif, özellikler, M1
-  - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+- [x] **D16** · 2 Ocak - 3 Ocak · Rapor: keşif, özellikler, M1
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 1 Ocak 2027 16:45, Dilruba (Claude yardımıyla)
   - **Önce:** Dilruba D8, Dilruba D10
   - **Bitti sayılması için:** Bölümler `rapor/` klasöründe
   - **Nasıl yapılacak:**
@@ -345,7 +345,7 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
     3. Her sayı koddan gelsin; kanıtı olmayan açıklamaya "olası neden" yaz
   - **Bunu bekleyen:** Dilruba D17
 - [ ] **D17** · 4 Ocak · Rapor: tartışma (neden, nerede başarılı, nerede hatalı)
-  - **Durum:** ⛔ BEKLE, önce: Dilruba D16 (rapor: keşif, özellikler, M1); Ece E13 (1. bölgenin yorumu); Dilruba D14 (2. bölgenin yorumu); Zümre Z14 (3. bölgenin yorumu)
+  - **Durum:** ⛔ BEKLE, önce: Ece E13 (1. bölgenin yorumu); Dilruba D14 (2. bölgenin yorumu); Zümre Z14 (3. bölgenin yorumu)
   - **Yapıldı:** -
   - **Önce:** Dilruba D16, Ece E13, Dilruba D14, Zümre Z14
   - **Bitti sayılması için:** Üç bölge de tartışıldı
