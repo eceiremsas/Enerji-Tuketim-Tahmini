@@ -446,15 +446,15 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Önce:** Ece E7, Zümre Z7
   - **Bitti sayılması için:** Denetim hatasız geçiyor; yeri değişen satırı yakalıyor
   - **Bunu bekleyen:** Ece E12
-- [ ] **Z9** · 2 Ocak · R1 ve R2'nin doğrulama sonuçlarını çıkar
+- [x] **Z9** · 2 Ocak · R1 ve R2'nin doğrulama sonuçlarını çıkar
   - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+  - **Yapıldı:** 1 Ocak 2027 16:16, Zümre (Claude yardımıyla)
   - **Önce:** Zümre Z3, Zümre Z6, Zümre Z7
   - **Bitti sayılması için:** Üç bölgenin doğrulama RMSE'si yukarıdaki RMSE tablosuyla aynı
   - **Bunu bekleyen:** Ece E11, Zümre Z16
-- [ ] **Z10** · 2 Ocak · modelSaatlik.m (M3): ağırlıkları her saat için ara
+- [x] **Z10** · 2 Ocak · modelSaatlik.m (M3): ağırlıkları her saat için ara
   - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+  - **Yapıldı:** 1 Ocak 2027 16:16, Zümre (Claude yardımıyla)
   - **Önce:** Ece E9
   - **Bitti sayılması için:** Üç bölgenin doğrulama RMSE'si yukarıdaki RMSE tablosuyla aynı
   - **Nasıl yapılacak:**
