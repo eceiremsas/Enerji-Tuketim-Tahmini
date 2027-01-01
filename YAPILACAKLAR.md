@@ -14,7 +14,7 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
 | Kişi | Biten | Şu an başlayabileceği işler |
 |---|---|---|
 | Ece | 13 / 25 | **EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
-| Dilruba | 13 / 25 | **D15** main.m'yi kendi bilgisayarında çalıştır<br>**DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)<br>**DB2** Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7) |
+| Dilruba | 14 / 25 | **DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)<br>**DB2** Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7) |
 | Zümre | 14 / 27 | **Z12** Seçilen modeli test verisinde BİR KEZ çalıştır<br>**Z15** main.m'yi kendi bilgisayarında çalıştır<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
 
 ## Hazır kodlar nereden alınacak?
@@ -329,9 +329,9 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Önce:** Dilruba D13
   - **Bitti sayılması için:** Bulgu ve olası neden ayrı yazıldı
   - **Bunu bekleyen:** Dilruba D17
-- [ ] **D15** · 3 Ocak · main.m'yi kendi bilgisayarında çalıştır
-  - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+- [x] **D15** · 3 Ocak · main.m'yi kendi bilgisayarında çalıştır
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 1 Ocak 2027 20:35, Dilruba (Claude yardımıyla)
   - **Önce:** Ece E12
   - **Bitti sayılması için:** Aynı sonuçlar çıktı
   - **Bunu bekleyen:** Zümre Z20
@@ -545,7 +545,7 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Bitti sayılması için:** 30 dakikanın altında
   - **Bunu bekleyen:** Zümre Z20
 - [ ] **Z20** · 5 Ocak · PROJE BİTTİ: rapor, kod ve sunumu istek tablosuyla karşılaştır
-  - **Durum:** ⛔ BEKLE, önce: Ece E18 (iki prova); Dilruba D20 (iki prova); Zümre Z19 (iki prova); Ece E16 (rapor okuması); Dilruba D18 (rapor okuması); Dilruba D15 (main.m denemesi); Zümre Z15 (main.m denemesi); Zümre Z23 (enerjiGUI.m'yi bütün modellerle dene ve satır satır anlat)
+  - **Durum:** ⛔ BEKLE, önce: Ece E18 (iki prova); Dilruba D20 (iki prova); Zümre Z19 (iki prova); Ece E16 (rapor okuması); Dilruba D18 (rapor okuması); Zümre Z15 (main.m denemesi); Zümre Z23 (enerjiGUI.m'yi bütün modellerle dene ve satır satır anlat)
   - **Yapıldı:** -
   - **Önce:** Ece E18, Dilruba D20, Zümre Z19, Ece E16, Dilruba D18, Dilruba D15, Zümre Z15, Zümre Z23
   - **Bitti sayılması için:** Teslim paketi hazır (Plan Bölüm 1.3)
