@@ -1,10 +1,11 @@
-function kontroller(dosya, T, S, F)
+function kontroller(dosya, T, S, F, egitim, dogrulama, test)
 %KONTROLLER Gerçek veri üzerinde temel denetimleri yapar.
-%   kontroller(dosya, T, S, F)
+%   kontroller(dosya, T, S, F, egitim, dogrulama, test)
 %   Girdi : dosya -> ham CSV dosyasının yolu
 %           T     -> veriYukle.m çıktısı (on dakikalık tablo)
 %           S     -> onIsle.m çıktısı (saatlik tablo)
 %           F     -> ozellikCikar.m çıktısı (özellik tablosu)
+%           egitim, dogrulama, test -> veriBol.m çıktıları
 %
 %   Denetim geçerse ekrana yazar, geçmezse programı hata ile durdurur.
 %
@@ -13,11 +14,12 @@ function kontroller(dosya, T, S, F)
 %   T = veriYukle(dosya);
 %   S = onIsle(T);
 %   F = ozellikCikar(S);
-%   kontroller(dosya, T, S, F);
+%   [egitim, dogrulama, test] = veriBol(F);
+%   kontroller(dosya, T, S, F, egitim, dogrulama, test);
 %
 %   Yazan: Ece İrem ŞAŞ (1. ve 2. denetim)
 %          Dilruba TAN (3. denetim)
-%   4. denetimi Zümre UYKUN ekleyecek.
+%          Zümre UYKUN (4. denetim)
 %
 %   Ders notu dayanakları (sayfa = PDF sayfa sırası):
 %   function                 Fonksiyonlaar s.5
@@ -28,6 +30,7 @@ function kontroller(dosya, T, S, F)
 %   T{ }                     MATLAB_Files s.37
 %   datetime + seconds       MATLAB_Files s.54
 %   length                   Matlab_Giris s.60
+%   max, min                 Matlab_Giris s.62-63
 %   sum ile koşul sayma      Görüntü İşleme s.15 ve s.50
 %   dizi indeksleme          CEN319_AraSinav_Uygulama s.2
 %   if, for, ~=              Loops and Conditional Statements s.13, s.22, s.31
@@ -103,4 +106,29 @@ if hatali > 0
     error('3. denetim: %d satırda sıcaklık farkı yanlış.', hatali);
 end
 fprintf('3. denetim geçti: %d kayıt beklenen zamanda, geçmiş değerler doğru saatten.\n', height(F));
+
+% 4. DENETİM: bölmeler zaman sırasında mı?
+%    a) F tablosunun satırları sıralı mı? Saat numarası her satırda tam 1 artmalı.
+saatNo = F.saatNo;
+for k = 2:height(F)
+    if saatNo(k) ~= saatNo(k-1) + 1
+        error('4. denetim: %d. satırın yeri değişmiş veya saat atlanmış.', k);
+    end
+end
+
+%    b) Her satır yalnızca bir bölmede mi?
+hatali = sum(egitim + dogrulama + test ~= 1);
+if hatali > 0
+    error('4. denetim: %d satır hiçbir bölmede değil veya birden fazla bölmede.', hatali);
+end
+
+%    c) Eğitim doğrulamadan, doğrulama testten önce mi bitiyor?
+if max(saatNo(egitim)) >= min(saatNo(dogrulama))
+    error('4. denetim: eğitimin son saati doğrulamadan önce değil.');
+end
+if max(saatNo(dogrulama)) >= min(saatNo(test))
+    error('4. denetim: doğrulamanın son saati testten önce değil.');
+end
+fprintf('4. denetim geçti: %d eğitim, %d doğrulama, %d test satırı zaman sırasında.\n', ...
+    sum(egitim), sum(dogrulama), sum(test));
 end
