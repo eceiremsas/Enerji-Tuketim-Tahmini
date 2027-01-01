@@ -14,7 +14,7 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
 | Kişi | Biten | Şu an başlayabileceği işler |
 |---|---|---|
 | Ece | 10 / 25 | **EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
-| Dilruba | 11 / 25 | **D6** veriBol.m'yi incele<br>**D9** modelDegisim.m'yi incele |
+| Dilruba | 13 / 25 | **DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)<br>**DB2** Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7) |
 | Zümre | 9 / 27 | **Z9** R1 ve R2'nin doğrulama sonuçlarını çıkar<br>**Z10** modelSaatlik.m (M3): ağırlıkları her saat için ara<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
 
 ## Hazır kodlar nereden alınacak?
@@ -126,13 +126,13 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Zümre Z12
 - [ ] **E10** · 2 Ocak · modelSaatlik.m ve kesifGrafik.m'yi incele
-  - **Durum:** ⛔ BEKLE, önce: Zümre Z10 (modelSaatlik.m); Dilruba D10 (kesifGrafik.m)
+  - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Önce:** Zümre Z10, Dilruba D10
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Zümre Z12
 - [ ] **E11** · 2 Ocak · Karşılaştırma tablosu ve model seçimi (yalnız doğrulama)
-  - **Durum:** ⛔ BEKLE, önce: Zümre Z9 (R1 ve R2 sonuçları); Zümre Z10 (modelSaatlik.m); Dilruba D8 (modelProfil.m)
+  - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Önce:** Zümre Z9, Zümre Z10, Dilruba D8, Ece E9
   - **Bitti sayılması için:** Seçilen model ve gerekçesi yazılı
@@ -284,15 +284,15 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
     4. Değiştir: yalnızca `F(egitim, :)` satırlarını çiz. Saat, gün ve hafta sonu için `F.saat`, `F.gun`, `F.haftaSonu` kullan. `yeniSekil` yerine `figure` yaz. `set(gca, ...)` içinde yalnızca `XTickLabel` kullan. Grafikleri `results` klasörüne kaydet
     5. Başına yaz: `Yazan: Zümre UYKUN, uyarlayan: Dilruba TAN`
   - **Bunu bekleyen:** Ece E10, Dilruba D16
-- [ ] **D6** · 1 Ocak - 2 Ocak · veriBol.m'yi incele
-  - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+- [x] **D6** · 1 Ocak - 2 Ocak · veriBol.m'yi incele
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 1 Ocak 2027 16:52, Dilruba (Claude yardımıyla)
   - **Önce:** Zümre Z7
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Zümre Z12
-- [ ] **D9** · 2 Ocak · modelDegisim.m'yi incele
-  - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+- [x] **D9** · 2 Ocak · modelDegisim.m'yi incele
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 1 Ocak 2027 16:52, Dilruba (Claude yardımıyla)
   - **Önce:** Ece E9
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Zümre Z12
@@ -463,19 +463,19 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
     3. İlk satır: `function [tahmin, w1, w2] = modelSaatlik(F, egitim, bolge)`
   - **Bunu bekleyen:** Ece E10, Ece E11, Zümre Z16
 - [ ] **Z11** · 2 Ocak · modelProfil.m'yi incele
-  - **Durum:** ⛔ BEKLE, önce: Dilruba D8 (modelProfil.m)
+  - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Önce:** Dilruba D8
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Zümre Z12
 - [ ] **Z13** · 2 Ocak · hataAnalizi.m'yi incele
-  - **Durum:** ⛔ BEKLE, önce: Dilruba D12 (hataAnalizi.m)
+  - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Önce:** Dilruba D12
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Zümre Z12, Dilruba D13
 - [ ] **Z12** · 3 Ocak · Seçilen modeli test verisinde BİR KEZ çalıştır
-  - **Durum:** ⛔ BEKLE, önce: Ece E12 (main.m); Dilruba D11 (özellik katkısı); Dilruba D6 (veriBol.m incelemesi); Dilruba D9 (modelDegisim.m incelemesi); Ece E10 (modelSaatlik.m ve kesifGrafik.m incelemesi); Zümre Z11 (modelProfil.m incelemesi); Zümre Z13 (hataAnalizi.m incelemesi)
+  - **Durum:** ⛔ BEKLE, önce: Ece E12 (main.m); Ece E10 (modelSaatlik.m ve kesifGrafik.m incelemesi); Zümre Z11 (modelProfil.m incelemesi); Zümre Z13 (hataAnalizi.m incelemesi)
   - **Yapıldı:** -
   - **Önce:** Ece E12, Dilruba D11, Ece E6, Dilruba D6, Dilruba D9, Ece E10, Zümre Z11, Zümre Z13
   - **Bitti sayılması için:** Test tablosu results/ içinde
