@@ -16,7 +16,7 @@ Geçmiş tüketimi kullanarak bir sonraki saatin tüketimini tahmin etmek, model
 | Dilruba TAN | `ozellikCikar`, `kesifGrafik`, `modelProfil`, `hataAnalizi` | M1 |
 | Zümre UYKUN | `veriBol`, `referansTahmin`, `modelSaatlik`, `performansHesapla` | M3 |
 
-`kontroller.m` ortaktır. Rapor ve sunum da üçe bölünür.
+`kontroller.m` ortaktır. `enerjiGUI.m` (Zümre) isteğe bağlı bonus arayüzdür. Rapor ve sunum da üçe bölünür.
 
 ## Veri seti
 
@@ -69,11 +69,13 @@ git clone https://github.com/eceiremsas/Enerji-Tuketim-Tahmini.git
 
 Kod tamamlandığında bütün adımlar `main.m` ile çalışacak.
 
+Arayüzü açmak için MATLAB'da proje klasöründeyken `enerjiGUI` yazın. Bölge, yöntem, dönem ve hafta seçilir; gerçek tüketim, tahmin ve hata çizilir.
+
 ## Çalışma düzeni
 
 - Her değişiklik ilgili dala push'lanır, gerçek veriyle denendikten sonra beklemeden `main` dalına pull request ile alınır.
 - Kodu yazmayan bir üye `main`'deki kodu çalıştırıp inceler. Çıkan sorun aynı dalda düzeltilip yeniden birleştirilir.
-- Yalnızca derste işlenen komut ve yöntemler kullanılır. Her fonksiyonun başına ders notu dayanağı yazılır.
+- Yalnızca derste işlenen komut ve yöntemler kullanılır. Her fonksiyonun başına ders notu dayanağı yazılır. Tek istisna, bonus arayüz `enerjiGUI.m` dosyasındaki arayüz komutlarıdır.
 
 ## Dallar
 
@@ -92,6 +94,7 @@ Her dal tek bir iş paketidir ve güncel `main` dalından açılır. Bir dal, o 
 | `ozellik/model-m2` | `modelDegisim.m` | Ece |
 | `ozellik/model-m3` | `modelSaatlik.m` | Zümre |
 | `ozellik/hata-analizi` | `hataAnalizi.m` | Dilruba |
+| `ozellik/arayuz` | `enerjiGUI.m` (bonus) | Zümre |
 | `ozellik/ana-program` | `main.m`, `kontroller.m` | Ece, ortak |
 | `belge/readme` | `README.md`, `Proje_Plani.pdf` | Ortak |
 | `belge/yapilacaklar` | `YAPILACAKLAR.md` | Ortak |
