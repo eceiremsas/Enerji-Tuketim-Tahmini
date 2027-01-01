@@ -419,9 +419,9 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Önce:** Ece E5
   - **Bitti sayılması için:** Çalıştırıldı, okundu, sorun kalmadı
   - **Bunu bekleyen:** Dilruba D5, Ece E7
-- [ ] **Z3** · 1 Ocak · performansHesapla.m: MAE, RMSE, MAPE, R²
+- [x] **Z3** · 1 Ocak · performansHesapla.m: MAE, RMSE, MAPE, R²
   - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+  - **Yapıldı:** 1 Ocak 2027 15:01, Zümre (Claude yardımıyla)
   - **Önce:** Zümre Z2, Ece E2, Dilruba D1, Zümre Z1
   - **Bitti sayılması için:** [100 120 140] ve [110 120 130] için 6,667 / 8,165 / 5,714 / 0,750
   - **Nasıl yapılacak:**
@@ -431,9 +431,9 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
     4. Hesaplar aynen kalsın. Baştaki açıklamada abs için slayt sayfasını Görüntü İşleme s.17 yap
     5. Başına yaz: `Yazan: Zümre UYKUN`
   - **Bunu bekleyen:** Zümre Z6, Ece E9, Dilruba D8, Ece E6, Zümre Z9, Dilruba D12
-- [ ] **Z6** · 1 Ocak · referansTahmin.m: R1 ve R2
+- [x] **Z6** · 1 Ocak · referansTahmin.m: R1 ve R2
   - **Durum:** ⛔ BEKLE, önce: Zümre Z3 (performansHesapla.m)
-  - **Yapıldı:** -
+  - **Yapıldı:** 1 Ocak 2027 15:01, Zümre (Claude yardımıyla)
   - **Önce:** Zümre Z3
   - **Bitti sayılması için:** 8.567 satırlık iki tahmin sütunu üretiyor
   - **Nasıl yapılacak:**
@@ -443,9 +443,9 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
     4. Değiştir: R1, `F` tablosunun `13+bolge` numaralı sütunu. R2, `S` tablosunun `7+bolge` numaralı sütununda hedef saatten 24 satır önceki değer. Hedef saatin `S` içindeki satırı `F.saatNo + 1`
     5. Başına yaz: `Yazan: Zümre UYKUN`
   - **Bunu bekleyen:** Ece E6, Zümre Z9
-- [ ] **Z7** · 1 Ocak · veriBol.m: zaman sırasıyla böl
+- [x] **Z7** · 1 Ocak · veriBol.m: zaman sırasıyla böl
   - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+  - **Yapıldı:** 1 Ocak 2027 15:01, Zümre (Claude yardımıyla)
   - **Önce:** Dilruba D5, Ece E8
   - **Bitti sayılması için:** 5.996 / 1.285 / 1.286 satır
   - **Nasıl yapılacak:**
@@ -455,9 +455,9 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
     4. Kalsın: %70 ve %85 sınırları. Çıkar: ölçekleme ve `B.` ile başlayan her şey. Satır sayısını `height(F)` ile al
     5. Başına yaz: `Yazan: Zümre UYKUN`
   - **Bunu bekleyen:** Zümre Z8, Ece E9, Dilruba D8, Dilruba D10, Dilruba D6, Zümre Z9, Dilruba D12
-- [ ] **Z8** · 1 Ocak · kontroller.m: 4. denetim (bölmelerin tarih ve satır sırası)
+- [x] **Z8** · 1 Ocak · kontroller.m: 4. denetim (bölmelerin tarih ve satır sırası)
   - **Durum:** ⛔ BEKLE, önce: Zümre Z7 (veriBol.m)
-  - **Yapıldı:** -
+  - **Yapıldı:** 1 Ocak 2027 15:01, Zümre (Claude yardımıyla)
   - **Önce:** Ece E7, Zümre Z7
   - **Bitti sayılması için:** Denetim hatasız geçiyor; yeri değişen satırı yakalıyor
   - **Nasıl yapılacak:**
