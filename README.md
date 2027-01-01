@@ -2,7 +2,7 @@
 
 Fas'ın Tetouan şehrinin üç bölgesi için saatlik elektrik tüketimini MATLAB ile tahmin eden CEN319 dersi final projesi.
 
-**Durum:** Veri okuma, ön işleme, özellikler, veri bölme, hata ölçütleri, referans tahminler, dört denetim ve M2 modeli (`modelDegisim.m`) hazır. Sırada M1 (`modelProfil.m`) ve M3 (`modelSaatlik.m`) var. Güncel işler: [YAPILACAKLAR.md](YAPILACAKLAR.md)
+**Durum:** Veri okuma, ön işleme, özellikler, veri bölme, hata ölçütleri, referans tahminler, dört denetim, üç model, keşif grafikleri ve hata analizi kodu hazır. Modeller doğrulama verisinde karşılaştırıldı ve M2 seçildi. Sırada `main.m` ve test var. Güncel işler: [YAPILACAKLAR.md](YAPILACAKLAR.md)
 
 ## Amaç
 
@@ -12,8 +12,8 @@ Geçmiş tüketimi kullanarak bir sonraki saatin tüketimini tahmin etmek, model
 
 | Üye | Kod | Model |
 |---|---|---|
-| Ece İrem ŞAŞ | `veriYukle`, `onIsle`, `modelDegisim`, `main` | M2 |
-| Dilruba TAN | `ozellikCikar`, `kesifGrafik`, `modelProfil`, `hataAnalizi` | M1 |
+| Ece İrem ŞAŞ | `veriYukle`, `onIsle`, `modelDegisim`, `modelKarsilastir`, `main` | M2 |
+| Dilruba TAN | `ozellikCikar`, `kesifGrafik`, `modelProfil`, `hataAnalizi`, `ozellikKatkisi` | M1 |
 | Zümre UYKUN | `veriBol`, `referansTahmin`, `modelSaatlik`, `performansHesapla` | M3 |
 
 `kontroller.m` ortaktır. `enerjiGUI.m` (Zümre) isteğe bağlı bonus arayüzdür. Rapor ve sunum da üçe bölünür.
@@ -46,7 +46,26 @@ Ham veri dosyası değiştirilmez. Projede yapay veri kullanılmaz.
 | M2 | Değişim modeli | Önceki saat + dünkü ve geçen haftaki artışın ağırlıklı payı |
 | M3 | Saate göre değişim | M2 ile aynı, ağırlıklar günün her saati için ayrı |
 
-Ölçütler: MAE, RMSE, MAPE ve R². Sonuçlar kod tamamlanınca buraya eklenecek.
+Ölçütler: MAE, RMSE, MAPE ve R².
+
+## Model seçimi
+
+Doğrulama verisindeki RMSE değerleri (kW). Test verisi bu seçimde kullanılmadı. Dört ölçütün hepsi: `results/dogrulama_sonuclari.csv`
+
+| Bölge | R1 | R2 | M1 | M2 | M3 |
+|---|---|---|---|---|---|
+| 1 | 2.722,8 | 1.630,7 | 2.962,0 | 682,4 | 677,1 |
+| 2 | 1.788,0 | 1.921,1 | 2.511,4 | 491,9 | 491,2 |
+| 3 | 1.394,0 | 817,7 | 7.028,0 | 389,8 | 402,7 |
+| Ortalama | 1.968,2 | 1.456,5 | 4.167,1 | **521,4** | 523,7 |
+
+**Seçilen model: M2.** Üç bölgede de aynı model kullanılır, ağırlıkları her bölge için ayrı öğrenilir.
+
+- Ortalama RMSE'si en küçük olan modeldir ve her bölgede iki referansı da geçer.
+- M3, 1. ve 2. bölgede yüzde birden az farkla öndedir; 3. bölgede M2'nin hatası yaklaşık yüzde 3 daha düşüktür.
+- M2'nin 2, M3'ün 48 ağırlığı vardır. Sonuçlar bu kadar yakınken daha basit olanı açıklamak da kolaydır.
+
+Test sonucu, test bir kez çalıştırılınca buraya eklenecek.
 
 ## Klasör yapısı
 
@@ -96,7 +115,7 @@ Her dal tek bir iş paketidir ve güncel `main` dalından açılır. Bir dal, o 
 | `ozellik/model-m3` | `modelSaatlik.m` | Zümre |
 | `ozellik/hata-analizi` | `hataAnalizi.m` | Dilruba |
 | `ozellik/arayuz` | `enerjiGUI.m` (bonus) | Zümre |
-| `ozellik/ana-program` | `main.m`, `kontroller.m` | Ece, ortak |
+| `ozellik/ana-program` | `main.m`, `modelKarsilastir.m`, `kontroller.m` | Ece, ortak |
 | `belge/readme` | `README.md`, `Proje_Plani.pdf` | Ortak |
 | `belge/yapilacaklar` | `YAPILACAKLAR.md` | Ortak |
 | `belge/rapor` | `rapor/`, her üyenin bölümü ayrı dosya | Ortak |
