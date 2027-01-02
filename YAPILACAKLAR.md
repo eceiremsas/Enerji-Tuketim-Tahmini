@@ -14,8 +14,8 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
 | Kişi | Biten | Şu an başlayabileceği işler |
 |---|---|---|
 | Ece | 15 / 24 | **EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
-| Dilruba | 16 / 24 | **D17** Rapor: tartışma (neden, nerede başarılı, nerede hatalı)<br>**DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)<br>**DB2** Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7) |
-| Zümre | 17 / 27 | **Z23** enerjiGUI.m'yi bütün modellerle dene ve satır satır anlat<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
+| Dilruba | 17 / 24 | **DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)<br>**DB2** Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7) |
+| Zümre | 17 / 27 | **Z23** enerjiGUI.m'yi bütün modellerle dene ve satır satır anlat<br>**Z17** Rapor: özet, sınırlar, sonuç; bölümleri birleştir<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
 
 ## Hazır kodlar nereden alınacak?
 
@@ -339,9 +339,9 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
     2. Kendi bölümünü ayrı Word dosyası olarak `rapor/` klasörüne, `belge/rapor` dalına ekle. Ortak dosyada aynı anda çalışılırsa Word dosyaları birleştirilemez
     3. Her sayı koddan gelsin; kanıtı olmayan açıklamaya "olası neden" yaz
   - **Bunu bekleyen:** Dilruba D17
-- [ ] **D17** · 4 Ocak · Rapor: tartışma (neden, nerede başarılı, nerede hatalı)
-  - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+- [x] **D17** · 4 Ocak · Rapor: tartışma (neden, nerede başarılı, nerede hatalı)
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 2 Ocak 2027 14:50, Dilruba (Claude yardımıyla)
   - **Önce:** Dilruba D16, Ece E13, Dilruba D14, Zümre Z14
   - **Bitti sayılması için:** Üç bölge de tartışıldı
   - **Bunu bekleyen:** Zümre Z17
@@ -512,7 +512,7 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
     2. Arayüz komutları derste yok. Her satırın ne yaptığını bakmadan anlatabil
   - **Bunu bekleyen:** Zümre Z20
 - [ ] **Z17** · 4 Ocak · Rapor: özet, sınırlar, sonuç; bölümleri birleştir
-  - **Durum:** ⛔ BEKLE, önce: Dilruba D17 (rapor: tartışma)
+  - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Önce:** Zümre Z16, Ece E15, Dilruba D17
   - **Bitti sayılması için:** Tek rapor dosyası
