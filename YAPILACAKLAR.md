@@ -13,7 +13,7 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
 
 | Kişi | Biten | Şu an başlayabileceği işler |
 |---|---|---|
-| Ece | 15 / 24 | **E16** Raporun tamamını oku, hataları düzelt<br>**E18** İki prova yap; birinde Zümre'nin bölümünü anlat<br>**EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
+| Ece | 16 / 24 | **E18** İki prova yap; birinde Zümre'nin bölümünü anlat<br>**EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
 | Dilruba | 17 / 24 | **D18** Raporun tamamını oku, hataları düzelt<br>**D20** İki prova yap; birinde Ece'nin bölümünü anlat<br>**DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)<br>**DB2** Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7) |
 | Zümre | 20 / 27 | **Z19** İki prova yap; birinde Dilruba'nın bölümünü anlat<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
 
@@ -168,9 +168,9 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Önce:** Ece E14, Ece E9, Ece E13, Dilruba D13, Dilruba D11
   - **Bitti sayılması için:** Bütün sayılar koddan
   - **Bunu bekleyen:** Zümre Z17
-- [ ] **E16** · 4 Ocak · Raporun tamamını oku, hataları düzelt
-  - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+- [x] **E16** · 4 Ocak · Raporun tamamını oku, hataları düzelt
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 2 Ocak 2027 22:30, Ece (Claude yardımıyla)
   - **Önce:** Zümre Z17
   - **Bitti sayılması için:** Okundu
   - **Bunu bekleyen:** Zümre Z20
@@ -534,7 +534,7 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Bitti sayılması için:** 15 dakikanın altında
   - **Bunu bekleyen:** Zümre Z20
 - [ ] **Z20** · 5 Ocak · PROJE BİTTİ: rapor, kod ve sunumu istek tablosuyla karşılaştır
-  - **Durum:** ⛔ BEKLE, önce: Ece E18 (iki prova); Dilruba D20 (iki prova); Zümre Z19 (iki prova); Ece E16 (rapor okuması); Dilruba D18 (rapor okuması)
+  - **Durum:** ⛔ BEKLE, önce: Ece E18 (iki prova); Dilruba D20 (iki prova); Zümre Z19 (iki prova); Dilruba D18 (rapor okuması)
   - **Yapıldı:** -
   - **Önce:** Ece E18, Dilruba D20, Zümre Z19, Ece E16, Dilruba D18, Dilruba D15, Zümre Z15, Zümre Z23
   - **Bitti sayılması için:** Teslim paketi hazır (Plan Bölüm 1.3)
