@@ -13,9 +13,9 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
 
 | Kişi | Biten | Şu an başlayabileceği işler |
 |---|---|---|
-| Ece | 15 / 24 | **E16** Raporun tamamını oku, hataları düzelt<br>**EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
-| Dilruba | 17 / 24 | **D18** Raporun tamamını oku, hataları düzelt<br>**DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)<br>**DB2** Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7) |
-| Zümre | 19 / 27 | **Z18** Slaytlar: sunumun tamamı, tek dosya<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
+| Ece | 15 / 24 | **E16** Raporun tamamını oku, hataları düzelt<br>**E18** İki prova yap; birinde Zümre'nin bölümünü anlat<br>**EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
+| Dilruba | 17 / 24 | **D18** Raporun tamamını oku, hataları düzelt<br>**D20** İki prova yap; birinde Ece'nin bölümünü anlat<br>**DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)<br>**DB2** Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7) |
+| Zümre | 20 / 27 | **Z19** İki prova yap; birinde Dilruba'nın bölümünü anlat<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
 
 ## Hazır kodlar nereden alınacak?
 
@@ -175,10 +175,10 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Bitti sayılması için:** Okundu
   - **Bunu bekleyen:** Zümre Z20
 - [ ] **E18** · 5 Ocak · İki prova yap; birinde Zümre'nin bölümünü anlat
-  - **Durum:** ⛔ BEKLE, önce: Zümre Z18 (slaytlar)
+  - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Önce:** Zümre Z18
-  - **Bitti sayılması için:** 30 dakikanın altında
+  - **Bitti sayılması için:** 15 dakikanın altında
   - **Bunu bekleyen:** Zümre Z20
 - [ ] **E19** · 6 Ocak · Teslim paketini son kez kontrol et
   - **Durum:** ⛔ BEKLE, önce: Zümre Z20 (proje bitiş kontrolü)
@@ -352,10 +352,10 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Bitti sayılması için:** Okundu
   - **Bunu bekleyen:** Zümre Z20
 - [ ] **D20** · 5 Ocak · İki prova yap; birinde Ece'nin bölümünü anlat
-  - **Durum:** ⛔ BEKLE, önce: Zümre Z18 (slaytlar)
+  - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Önce:** Zümre Z18
-  - **Bitti sayılması için:** 30 dakikanın altında
+  - **Bitti sayılması için:** 15 dakikanın altında
   - **Bunu bekleyen:** Zümre Z20
 - [ ] **D21** · 8 Ocak · Sunum: 8 Ocak, 17:00-17:30, Ofis F-309
   - **Durum:** ⛔ BEKLE, önce: Ece E20 (teslim)
@@ -520,18 +520,18 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
     1. `rapor/` klasöründeki bölümleri plandaki sırayla (Bölüm 13) tek Word dosyasında topla
     2. Kaynak numaralarını baştan sona yeniden sırala, kaynakları ve kod eklerini en sona al
   - **Bunu bekleyen:** Ece E16, Dilruba D18, Zümre Z18
-- [ ] **Z18** · 5 Ocak · Slaytlar: sunumun tamamı, tek dosya
-  - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+- [x] **Z18** · 5 Ocak · Slaytlar: sunumun tamamı, tek dosya
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 2 Ocak 2027 15:45, Zümre (Claude yardımıyla)
   - **Önce:** Zümre Z17
-  - **Bitti sayılması için:** Her üye için 8 dakikalık bölüm, tek dosya
+  - **Bitti sayılması için:** Her üye için 5 dakikalık bölüm, tek dosya (15 dakika sunum, 5 dakika soru)
   - **Not:** Ece'nin (veri seti, ön işleme, M2) ve Dilruba'nın (keşif, özellikler, M1) slaytları 2 Ocak'ta bu işe eklendi. Sunumda herkes kendi bölümünü anlatır.
   - **Bunu bekleyen:** Ece E18, Dilruba D20, Zümre Z19
 - [ ] **Z19** · 5 Ocak · İki prova yap; birinde Dilruba'nın bölümünü anlat
-  - **Durum:** ⛔ BEKLE, önce: Zümre Z18 (slaytlar)
+  - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Önce:** Zümre Z18
-  - **Bitti sayılması için:** 30 dakikanın altında
+  - **Bitti sayılması için:** 15 dakikanın altında
   - **Bunu bekleyen:** Zümre Z20
 - [ ] **Z20** · 5 Ocak · PROJE BİTTİ: rapor, kod ve sunumu istek tablosuyla karşılaştır
   - **Durum:** ⛔ BEKLE, önce: Ece E18 (iki prova); Dilruba D20 (iki prova); Zümre Z19 (iki prova); Ece E16 (rapor okuması); Dilruba D18 (rapor okuması)
