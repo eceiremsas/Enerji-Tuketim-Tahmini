@@ -2,7 +2,7 @@
 
 Fas'ın Tetouan şehrinin üç bölgesi için saatlik elektrik tüketimini MATLAB ile tahmin eden CEN319 dersi final projesi.
 
-**Durum:** Veri okuma, ön işleme, özellikler, veri bölme, hata ölçütleri, referans tahminler, dört denetim, üç model, keşif grafikleri, hata analizi kodu ve `main.m` hazır. Modeller doğrulama verisinde karşılaştırıldı ve M2 seçildi. Test bir kez yapıldı, M2 üç bölgede de iki referansı geçti. Hata grafikleri ve üç bölgenin yorumu hazır. Sırada raporun tartışma bölümü, bölümlerin birleştirilmesi ve kalan slaytlar var. Güncel işler: [YAPILACAKLAR.md](YAPILACAKLAR.md)
+**Durum:** Veri okuma, ön işleme, özellikler, veri bölme, hata ölçütleri, referans tahminler, dört denetim, üç model, keşif grafikleri, hata analizi kodu ve `main.m` hazır. Modeller doğrulama verisinde karşılaştırıldı ve M2 seçildi. Test bir kez yapıldı, M2 üç bölgede de iki referansı geçti. Hata grafikleri ve üç bölgenin yorumu hazır. Sırada raporun tartışma bölümü, bölümlerin birleştirilmesi ve slaytlar var. Güncel işler: [YAPILACAKLAR.md](YAPILACAKLAR.md)
 
 ## Amaç
 
@@ -16,7 +16,7 @@ Geçmiş tüketimi kullanarak bir sonraki saatin tüketimini tahmin etmek, model
 | Dilruba TAN | `ozellikCikar`, `kesifGrafik`, `modelProfil`, `hataAnalizi`, `ozellikKatkisi` | M1 |
 | Zümre UYKUN | `veriBol`, `referansTahmin`, `modelSaatlik`, `performansHesapla` | M3 |
 
-`kontroller.m` ortaktır. `enerjiGUI.m` (Zümre) isteğe bağlı bonus arayüzdür. Rapor ve sunum da üçe bölünür.
+`kontroller.m` ortaktır. `enerjiGUI.m` (Zümre) isteğe bağlı bonus arayüzdür. Rapor üçe bölünür. Slaytları Zümre hazırlar, sunumda herkes kendi bölümünü anlatır.
 
 ## Veri seti
 
@@ -88,7 +88,6 @@ YAPILACAKLAR.md      kim, neyi, ne zaman yapacak
 *.m                  MATLAB kodları
 results/             koddan üretilen tablo ve grafikler
 rapor/               rapor bölümleri (Word)
-sunum/               sunum slaytları (PowerPoint)
 ```
 
 ## Kurulum
@@ -135,7 +134,7 @@ Her dal tek bir iş paketidir ve güncel `main` dalından açılır. Bir dal, o 
 | `belge/readme` | `README.md`, `Proje_Plani.pdf` | Ortak |
 | `belge/yapilacaklar` | `YAPILACAKLAR.md` | Ortak |
 | `belge/rapor` | `rapor/`, her üyenin bölümü ayrı dosya | Ortak |
-| `belge/sunum` | `sunum/`, her üyenin slaytları ayrı dosya | Ortak |
+| `belge/sunum` | Sunum slaytları | Zümre |
 
 ## Kaynaklar
 
