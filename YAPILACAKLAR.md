@@ -13,8 +13,8 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
 
 | Kişi | Biten | Şu an başlayabileceği işler |
 |---|---|---|
-| Ece | 13 / 25 | **EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
-| Dilruba | 14 / 25 | **D13** Test sonucunun hata grafikleri ve Pareto<br>**DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)<br>**DB2** Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7) |
+| Ece | 13 / 25 | **E13** 1. bölgenin yorumu: nerede ve neden hata var?<br>**EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
+| Dilruba | 15 / 25 | **D14** 2. bölgenin yorumu: nerede ve neden hata var?<br>**DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)<br>**DB2** Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7) |
 | Zümre | 17 / 27 | **Z23** enerjiGUI.m'yi bütün modellerle dene ve satır satır anlat<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
 
 ## Hazır kodlar nereden alınacak?
@@ -157,13 +157,13 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Bitti sayılması için:** Bölümler `rapor/` klasöründe
   - **Bunu bekleyen:** Ece E15
 - [ ] **E13** · 3 Ocak · 1. bölgenin yorumu: nerede ve neden hata var?
-  - **Durum:** ⛔ BEKLE, önce: Dilruba D13 (hata grafikleri)
+  - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Önce:** Dilruba D13
   - **Bitti sayılması için:** Bulgu ve olası neden ayrı yazıldı
   - **Bunu bekleyen:** Ece E15, Dilruba D17
 - [ ] **E15** · 4 Ocak · Rapor: M2 ve sonuçlar; her sayıyı kodla karşılaştır
-  - **Durum:** ⛔ BEKLE, önce: Ece E13 (1. bölgenin yorumu); Dilruba D13 (hata grafikleri)
+  - **Durum:** ⛔ BEKLE, önce: Ece E13 (1. bölgenin yorumu)
   - **Yapıldı:** -
   - **Önce:** Ece E14, Ece E9, Ece E13, Dilruba D13, Dilruba D11
   - **Bitti sayılması için:** Bütün sayılar koddan
@@ -317,14 +317,14 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Önce:** Ece E9
   - **Bitti sayılması için:** Katkı tablosu hazır
   - **Bunu bekleyen:** Zümre Z12, Ece E15
-- [ ] **D13** · 3 Ocak · Test sonucunun hata grafikleri ve Pareto
-  - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+- [x] **D13** · 3 Ocak · Test sonucunun hata grafikleri ve Pareto
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 2 Ocak 2027 11:20, Dilruba (Claude yardımıyla)
   - **Önce:** Dilruba D12, Zümre Z12, Zümre Z13
   - **Bitti sayılması için:** Bütün grafikler results/ içinde
   - **Bunu bekleyen:** Ece E13, Dilruba D14, Zümre Z14, Ece E15
 - [ ] **D14** · 3 Ocak · 2. bölgenin yorumu: nerede ve neden hata var?
-  - **Durum:** ⛔ BEKLE, önce: Dilruba D13 (hata grafikleri)
+  - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Önce:** Dilruba D13
   - **Bitti sayılması için:** Bulgu ve olası neden ayrı yazıldı
