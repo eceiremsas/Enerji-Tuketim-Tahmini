@@ -13,8 +13,8 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
 
 | Kişi | Biten | Şu an başlayabileceği işler |
 |---|---|---|
-| Ece | 16 / 25 | **EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
-| Dilruba | 16 / 25 | **D17** Rapor: tartışma (neden, nerede başarılı, nerede hatalı)<br>**DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)<br>**DB2** Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7) |
+| Ece | 15 / 24 | **EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
+| Dilruba | 16 / 24 | **D17** Rapor: tartışma (neden, nerede başarılı, nerede hatalı)<br>**DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)<br>**DB2** Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7) |
 | Zümre | 17 / 27 | **Z23** enerjiGUI.m'yi bütün modellerle dene ve satır satır anlat<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
 
 ## Hazır kodlar nereden alınacak?
@@ -35,7 +35,7 @@ Modeller planlanandan geç kaldığı için kalan işler 1 Ocak'ta yeniden sıra
 | 2 Ocak | E6, E10, E11, E12, E14 | D6, D9, D10, D11, D12 | Z9, Z10 (M3), Z11, Z13 | Model seçildi, `main.m` çalışıyor |
 | 3 Ocak | E13 | D13, D14, D15, D16 | Z12 (test, bir kez), Z14, Z15, Z16, Z23 | Test sonucu, grafikler ve yorumlar hazır |
 | 4 Ocak | E15, E16 | D17, D18 | Z17 | Rapor bitti |
-| 5 Ocak | E17, E18 | D19, D20 | Z18, Z19, Z20 | Sunum ve iki prova bitti |
+| 5 Ocak | E18 | D20 | Z18, Z19, Z20 | Sunum ve iki prova bitti |
 
 Kod incelemeleri kod yazmayı bekletmez, ama hepsi test çalıştırılmadan (Z12) önce biter.
 
@@ -167,23 +167,17 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Yapıldı:** 2 Ocak 2027 13:15, Ece (Claude yardımıyla)
   - **Önce:** Ece E14, Ece E9, Ece E13, Dilruba D13, Dilruba D11
   - **Bitti sayılması için:** Bütün sayılar koddan
-  - **Bunu bekleyen:** Zümre Z17, Ece E17
+  - **Bunu bekleyen:** Zümre Z17
 - [ ] **E16** · 4 Ocak · Raporun tamamını oku, hataları düzelt
   - **Durum:** ⛔ BEKLE, önce: Zümre Z17 (rapor: özet, sınırlar, sonuç)
   - **Yapıldı:** -
   - **Önce:** Zümre Z17
   - **Bitti sayılması için:** Okundu
   - **Bunu bekleyen:** Zümre Z20
-- [x] **E17** · 5 Ocak · Slaytlar: veri seti, ön işleme, M2
-  - **Durum:** ✅ BİTTİ
-  - **Yapıldı:** 2 Ocak 2027 13:26, Ece (Claude yardımıyla)
-  - **Önce:** Ece E15
-  - **Bitti sayılması için:** 8 dakikalık bölüm
-  - **Bunu bekleyen:** Ece E18, Dilruba D20, Zümre Z19
 - [ ] **E18** · 5 Ocak · İki prova yap; birinde Zümre'nin bölümünü anlat
-  - **Durum:** ⛔ BEKLE, önce: Dilruba D19 (slaytlar); Zümre Z18 (slaytlar)
+  - **Durum:** ⛔ BEKLE, önce: Zümre Z18 (slaytlar)
   - **Yapıldı:** -
-  - **Önce:** Ece E17, Dilruba D19, Zümre Z18
+  - **Önce:** Zümre Z18
   - **Bitti sayılması için:** 30 dakikanın altında
   - **Bunu bekleyen:** Zümre Z20
 - [ ] **E19** · 6 Ocak · Teslim paketini son kez kontrol et
@@ -350,23 +344,17 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Yapıldı:** -
   - **Önce:** Dilruba D16, Ece E13, Dilruba D14, Zümre Z14
   - **Bitti sayılması için:** Üç bölge de tartışıldı
-  - **Bunu bekleyen:** Zümre Z17, Dilruba D19
+  - **Bunu bekleyen:** Zümre Z17
 - [ ] **D18** · 4 Ocak · Raporun tamamını oku, hataları düzelt
   - **Durum:** ⛔ BEKLE, önce: Zümre Z17 (rapor: özet, sınırlar, sonuç)
   - **Yapıldı:** -
   - **Önce:** Zümre Z17
   - **Bitti sayılması için:** Okundu
   - **Bunu bekleyen:** Zümre Z20
-- [ ] **D19** · 5 Ocak · Slaytlar: keşif, özellikler, M1
-  - **Durum:** ⛔ BEKLE, önce: Dilruba D17 (rapor: tartışma)
-  - **Yapıldı:** -
-  - **Önce:** Dilruba D17
-  - **Bitti sayılması için:** 8 dakikalık bölüm
-  - **Bunu bekleyen:** Ece E18, Dilruba D20, Zümre Z19
 - [ ] **D20** · 5 Ocak · İki prova yap; birinde Ece'nin bölümünü anlat
-  - **Durum:** ⛔ BEKLE, önce: Dilruba D19 (slaytlar); Zümre Z18 (slaytlar)
+  - **Durum:** ⛔ BEKLE, önce: Zümre Z18 (slaytlar)
   - **Yapıldı:** -
-  - **Önce:** Ece E17, Dilruba D19, Zümre Z18
+  - **Önce:** Zümre Z18
   - **Bitti sayılması için:** 30 dakikanın altında
   - **Bunu bekleyen:** Zümre Z20
 - [ ] **D21** · 8 Ocak · Sunum: 8 Ocak, 17:00-17:30, Ofis F-309
@@ -532,16 +520,17 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
     1. `rapor/` klasöründeki bölümleri plandaki sırayla (Bölüm 13) tek Word dosyasında topla
     2. Kaynak numaralarını baştan sona yeniden sırala, kaynakları ve kod eklerini en sona al
   - **Bunu bekleyen:** Ece E16, Dilruba D18, Zümre Z18
-- [ ] **Z18** · 5 Ocak · Slaytlar: problem, bölme, ölçütler, M3; slaytları birleştir
+- [ ] **Z18** · 5 Ocak · Slaytlar: sunumun tamamı, tek dosya
   - **Durum:** ⛔ BEKLE, önce: Zümre Z17 (rapor: özet, sınırlar, sonuç)
   - **Yapıldı:** -
   - **Önce:** Zümre Z17
-  - **Bitti sayılması için:** 8 dakikalık bölüm, tek dosya
+  - **Bitti sayılması için:** Her üye için 8 dakikalık bölüm, tek dosya
+  - **Not:** Ece'nin (veri seti, ön işleme, M2) ve Dilruba'nın (keşif, özellikler, M1) slaytları 2 Ocak'ta bu işe eklendi. Sunumda herkes kendi bölümünü anlatır.
   - **Bunu bekleyen:** Ece E18, Dilruba D20, Zümre Z19
 - [ ] **Z19** · 5 Ocak · İki prova yap; birinde Dilruba'nın bölümünü anlat
-  - **Durum:** ⛔ BEKLE, önce: Dilruba D19 (slaytlar); Zümre Z18 (slaytlar)
+  - **Durum:** ⛔ BEKLE, önce: Zümre Z18 (slaytlar)
   - **Yapıldı:** -
-  - **Önce:** Ece E17, Dilruba D19, Zümre Z18
+  - **Önce:** Zümre Z18
   - **Bitti sayılması için:** 30 dakikanın altında
   - **Bunu bekleyen:** Zümre Z20
 - [ ] **Z20** · 5 Ocak · PROJE BİTTİ: rapor, kod ve sunumu istek tablosuyla karşılaştır
