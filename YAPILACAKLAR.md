@@ -13,7 +13,7 @@ Proje 5 Ocak'ta biter. 6-7 Ocak teslim ve bireysel çalışma, 8 Ocak 17:00-17:3
 
 | Kişi | Biten | Şu an başlayabileceği işler |
 |---|---|---|
-| Ece | 14 / 25 | **E15** Rapor: M2 ve sonuçlar; her sayıyı kodla karşılaştır<br>**EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
+| Ece | 15 / 25 | **E17** Slaytlar: veri seti, ön işleme, M2<br>**EB1** Çalış: textscan (Dosya s.29), sscanf (s.16), datetime (s.54)<br>**EB2** Çalış: iç içe for ve if (Döngü s.12-22) |
 | Dilruba | 16 / 25 | **D17** Rapor: tartışma (neden, nerede başarılı, nerede hatalı)<br>**DB1** Çalış: mantıksal indeks (Uyg soru 4), mod (Döngü s.31)<br>**DB2** Çalış: plot, subplot, scatter (Grafik s.9-18), bar, histogram (Çubuk s.3-7) |
 | Zümre | 17 / 27 | **Z23** enerjiGUI.m'yi bütün modellerle dene ve satır satır anlat<br>**ZB1** Çalış: fonksiyon yazma (Fonksiyonlar s.4-9), mean, std (Fonk s.23)<br>**ZB2** Çalış: iç içe for ve if (Döngü s.12-22) |
 
@@ -162,9 +162,9 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Önce:** Dilruba D13
   - **Bitti sayılması için:** Bulgu ve olası neden ayrı yazıldı
   - **Bunu bekleyen:** Ece E15, Dilruba D17
-- [ ] **E15** · 4 Ocak · Rapor: M2 ve sonuçlar; her sayıyı kodla karşılaştır
-  - **Durum:** ▶ BAŞLA
-  - **Yapıldı:** -
+- [x] **E15** · 4 Ocak · Rapor: M2 ve sonuçlar; her sayıyı kodla karşılaştır
+  - **Durum:** ✅ BİTTİ
+  - **Yapıldı:** 2 Ocak 2027 13:15, Ece (Claude yardımıyla)
   - **Önce:** Ece E14, Ece E9, Ece E13, Dilruba D13, Dilruba D11
   - **Bitti sayılması için:** Bütün sayılar koddan
   - **Bunu bekleyen:** Zümre Z17, Ece E17
@@ -175,7 +175,7 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
   - **Bitti sayılması için:** Okundu
   - **Bunu bekleyen:** Zümre Z20
 - [ ] **E17** · 5 Ocak · Slaytlar: veri seti, ön işleme, M2
-  - **Durum:** ⛔ BEKLE, önce: Ece E15 (rapor: M2 ve sonuçlar)
+  - **Durum:** ▶ BAŞLA
   - **Yapıldı:** -
   - **Önce:** Ece E15
   - **Bitti sayılması için:** 8 dakikalık bölüm
@@ -524,7 +524,7 @@ Kodunuz farklı bir sayı veriyorsa durup nedenini bulun. Test sonuçları buray
     2. Arayüz komutları derste yok. Her satırın ne yaptığını bakmadan anlatabil
   - **Bunu bekleyen:** Zümre Z20
 - [ ] **Z17** · 4 Ocak · Rapor: özet, sınırlar, sonuç; bölümleri birleştir
-  - **Durum:** ⛔ BEKLE, önce: Ece E15 (rapor: M2 ve sonuçlar); Dilruba D17 (rapor: tartışma)
+  - **Durum:** ⛔ BEKLE, önce: Dilruba D17 (rapor: tartışma)
   - **Yapıldı:** -
   - **Önce:** Zümre Z16, Ece E15, Dilruba D17
   - **Bitti sayılması için:** Tek rapor dosyası
